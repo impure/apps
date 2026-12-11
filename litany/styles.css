@@ -815,25 +815,16 @@ button {
   padding: 0 6px;
   color: #ffffff;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2px;
   font-weight: 700;
-  font-size: 0.76rem;
+  font-size: 0.82rem;
   transition: transform 0.12s ease, filter 0.15s ease;
 }
 
 .srs-btn:hover {
   transform: translateY(-2px);
   filter: brightness(1.06);
-}
-
-.srs-btn span {
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
-  font-weight: 500;
-  opacity: 0.9;
 }
 
 .srs-again { background: var(--srs-again); }

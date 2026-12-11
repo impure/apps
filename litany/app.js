@@ -332,10 +332,10 @@
             <p class="answer-note">${card.note}</p>
           </div>
           <div class="srs-buttons" role="group" aria-label="Rate how well you remembered this phrase">
-            <button type="button" class="srs-btn srs-again" data-rate="again">Again<span>&lt;1m</span></button>
-            <button type="button" class="srs-btn srs-hard" data-rate="hard">Hard<span>2d</span></button>
-            <button type="button" class="srs-btn srs-good" data-rate="good">Good<span>4d</span></button>
-            <button type="button" class="srs-btn srs-easy" data-rate="easy">Easy<span>9d</span></button>
+            <button type="button" class="srs-btn srs-again" data-rate="again">Again</button>
+            <button type="button" class="srs-btn srs-hard" data-rate="hard">Hard</button>
+            <button type="button" class="srs-btn srs-good" data-rate="good">Good</button>
+            <button type="button" class="srs-btn srs-easy" data-rate="easy">Easy</button>
           </div>
         `;
         answerPanel.querySelectorAll(".srs-btn").forEach((btn) => {
