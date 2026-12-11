@@ -182,11 +182,10 @@
   };
 
   const RATING_MESSAGES = {
-    again: "Words reset · Will reappear in this session",
-    almost: "Close recall · Shortened word interval (1d)",
-    hard: "Words boosted · Next review in ~2 days",
-    good: "Words boosted · Next review in ~4 days",
-    easy: "Mastery jumped · Next review in ~9 days"
+    again: "Reset · Reappears in this session",
+    hard: "Words boosted · Next review ~2d",
+    good: "Words boosted · Next review ~4d",
+    easy: "Mastery jumped · Next review ~9d"
   };
 
   let currentLang = "es";
@@ -235,7 +234,7 @@
   function renderInspector(card) {
     if (!inspectorEl) return;
     if (selectedTokenIdx === null) {
-      inspectorEl.innerHTML = `<span class="inspector-hint">Tap any word above to inspect its meaning &amp; frequency</span>`;
+      inspectorEl.innerHTML = `<span class="inspector-hint">Tap any word to inspect meaning &amp; rank</span>`;
       return;
     }
 
@@ -334,7 +333,6 @@
           </div>
           <div class="srs-buttons" role="group" aria-label="Rate how well you remembered this phrase">
             <button type="button" class="srs-btn srs-again" data-rate="again">Again<span>&lt;1m</span></button>
-            <button type="button" class="srs-btn srs-almost" data-rate="almost">Almost<span>1d</span></button>
             <button type="button" class="srs-btn srs-hard" data-rate="hard">Hard<span>2d</span></button>
             <button type="button" class="srs-btn srs-good" data-rate="good">Good<span>4d</span></button>
             <button type="button" class="srs-btn srs-easy" data-rate="easy">Easy<span>9d</span></button>
