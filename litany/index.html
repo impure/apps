@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Litany — Language Learning with Spaced Repetition &amp; i + 1 Sentences</title>
+  <meta
+    name="description"
+    content="Litany combines the speed of Anki with the ease of curated language learning. Learn 18+ languages through word-level spaced repetition and i + 1 sentence mining."
+  />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Litany — Language Learning SRS" />
+  <meta
+    property="og:description"
+    content="The speed of Anki without the setup. Master vocabulary in context with word-level spaced repetition and i + 1 sentence mining."
+  />
+  <meta property="og:image" content="./icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#0084ff" />
+
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="../" class="back-hub" aria-label="Back to All Apps">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5" />
+            <path d="m12 19-7-7 7-7" />
+          </svg>
+          <span>Apps</span>
+        </a>
+        <a href="#top" class="brand">
+          <img src="./icon.png" alt="Litany icon" class="brand-icon" width="34" height="34" />
+          <span>Litany</span>
+        </a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#languages">Languages</a>
+        <a href="#pro">Free &amp; Pro</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" /><path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" /><path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+        </button>
+        <a href="#download" class="btn-nav">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Word-Level SRS · i + 1 Sentence Mining
+          </div>
+          <h1 class="hero-title">
+            The speed of Anki.<br />
+            <span class="accent-text">Zero deck setup.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Litany pairs scientifically backed spaced repetition with 14,000+ curated phrases—automatically serving natural sentences that introduce just one new word at a time.
+          </p>
+
+          <div class="store-row">
+            <a
+              href="https://apps.apple.com/app/litany-language-learning/id1612470659"
+              class="store-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Download on the</span>
+                <span class="store-name">App Store</span>
+              </span>
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.amorfatite.litany"
+              class="store-btn store-btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Get it on</span>
+                <span class="store-name">Google Play</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="App highlights">
+            <div class="stat-item">
+              <span class="stat-value">18+</span>
+              <span class="stat-label">Languages to learn</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">14,000+</span>
+              <span class="stat-label">Curated phrases</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">iOS &amp; Android</span>
+              <span class="stat-label">Free to start</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Litany Card Preview -->
+        <div class="demo-wrap">
+          <div class="demo-lang-tabs" role="tablist" aria-label="Demo language">
+            <button type="button" class="lang-tab active" data-lang="es" role="tab">Spanish</button>
+            <button type="button" class="lang-tab" data-lang="fr" role="tab">French</button>
+            <button type="button" class="lang-tab" data-lang="de" role="tab">German</button>
+            <button type="button" class="lang-tab" data-lang="zh" role="tab">Mandarin</button>
+          </div>
+
+          <div class="phone-shell">
+            <div class="phone-screen">
+              <div class="phone-topbar">
+                <div class="phone-progress-wrap">
+                  <span id="demo-counter">Spanish · 1/3</span>
+                  <div class="phone-progress-dots" id="demo-dots" aria-hidden="true"></div>
+                </div>
+                <button type="button" class="blur-pill" id="demo-blur-btn" aria-pressed="false">
+                  Blur: Off
+                </button>
+              </div>
+
+              <div class="card-stage">
+                <div class="litany-card">
+                  <div class="card-header-row">
+                    <span class="iplus1-tag">i + 1 · 1 new word</span>
+                    <button type="button" class="speak-btn" id="demo-speak-btn" aria-label="Listen to phrase">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                      </svg>
+                      Listen
+                    </button>
+                  </div>
+
+                  <div class="phrase-tokens" id="demo-tokens"></div>
+                  <p class="phrase-pinyin" id="demo-pinyin" hidden></p>
+                  <div class="word-inspector" id="demo-inspector" aria-live="polite"></div>
+                </div>
+
+                <div class="answer-panel" id="demo-answer"></div>
+                <div class="srs-toast" id="demo-toast" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+
+          <p class="demo-caption">
+            Interactive preview — tap any word, try Blur mode, or rate a card to see i + 1 progression.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">The Method</p>
+          <h2 class="section-title">Built around how memory actually works.</h2>
+          <p class="section-desc">
+            Most apps either drown you in manual flashcard setup or trap you in slow, gamified drills. Litany automates comprehensible input and spaced repetition down to the individual word.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01 · i + 1</span>
+            <h3>One new word at a time</h3>
+            <p>
+              Inspired by Stephen Krashen's comprehensible input hypothesis, Litany scans thousands of frequency-ranked sentences to find phrases where you already know every word except one.
+            </p>
+            <div class="step-visual" aria-hidden="true">
+              <span class="mini-pill">Sé</span>
+              <span class="mini-pill">que</span>
+              <span class="mini-pill">tienes</span>
+              <span class="mini-pill highlight">razón (+1)</span>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">02 · WORD-LEVEL SRS</span>
+            <h3>Schedules words, not static cards</h3>
+            <p>
+              Instead of making you memorize the exact same card over and over, Litany tracks every word with an SM-2 scheduler and selects the smallest set of fresh sentences that cover all your due words.
+            </p>
+            <div class="step-visual" aria-hidden="true">
+              <span class="mini-pill">Again</span>
+              <span class="mini-pill">Almost</span>
+              <span class="mini-pill">Hard</span>
+              <span class="mini-pill highlight">Good · 4d</span>
+              <span class="mini-pill">Easy</span>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">03 · DEEP CONTEXT</span>
+            <h3>Tap, listen, and break it down</h3>
+            <p>
+              Blur the text to train your ear first, tap any word for instant meaning, inspect conjugation tables, or expand an AI chunk-by-chunk phrase breakdown whenever grammar gets tricky.
+            </p>
+            <div class="step-visual" aria-hidden="true">
+              <span class="mini-pill">Blur Mode</span>
+              <span class="mini-pill">Slow TTS</span>
+              <span class="mini-pill highlight">AI Breakdown</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="compare-strip" aria-label="How Litany compares">
+          <div class="compare-col">
+            <h4>Gamified Apps</h4>
+            <p>Easy to open, but slow to build real vocabulary. Repetitive matching exercises rarely scale past beginner phrases.</p>
+          </div>
+          <div class="compare-col">
+            <h4>DIY Flashcard Decks</h4>
+            <p>Incredibly fast retention, but finding quality decks, configuring settings, and manually mining i + 1 sentences takes hours.</p>
+          </div>
+          <div class="compare-col is-litany">
+            <h4>Litany <span class="badge-litany">Best of both</span></h4>
+            <p>True spaced-repetition speed out of the box—curated, frequency-ordered sentences tailored automatically to the words you know.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Bento -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Features</p>
+          <h2 class="section-title">Everything you need for daily fluency habits.</h2>
+          <p class="section-desc">
+            Thoughtfully engineered for serious learners—from total beginners to experienced polyglots skipping straight to intermediate vocabulary.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z" />
+              </svg>
+            </div>
+            <h3>AI Phrase Breakdowns &amp; Insights</h3>
+            <p>Unpack unfamiliar grammar chunk by chunk, explore verb conjugation tables, and read AI word notes and mnemonics right inside your review.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+              </svg>
+            </div>
+            <h3>Listening-First Audio &amp; Blur</h3>
+            <p>Train real comprehension by blurring the sentence until you hear it spoken aloud. Choose custom voices and adjust playback speed anytime.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <h3>Skip-Ahead &amp; Custom Pace</h3>
+            <p>Already know the basics? Skip ahead by word frequency tier during setup, and dial in how many new words you want to learn each day.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <h3>Heatmap Calendar &amp; Streaks</h3>
+            <p>Watch your vocabulary grow with a contribution-style review heatmap, daily streaks, session history, and word mastery stats.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+              </svg>
+            </div>
+            <h3>Offline-Ready &amp; Cloud Sync</h3>
+            <p>Review on flights, subways, or anywhere without a signal. Enable automatic cloud sync to back up and mirror progress across your devices.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+              </svg>
+            </div>
+            <h3>One-Handed &amp; Ultra Dark Modes</h3>
+            <p>Designed for comfortable daily sessions with left/right one-handed layouts plus Light, Dark, Ultra Dark, and AMOLED Über Dark themes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported Languages -->
+    <section class="section section-alt" id="languages">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Languages</p>
+          <h2 class="section-title">18 languages from English, plus 6 paths to English.</h2>
+          <p class="section-desc">
+            Every language pair is backed by curated frequency lists and pre-translated sentences—including optional Pinyin for Mandarin Chinese.
+          </p>
+        </div>
+
+        <div class="lang-toggle-bar" role="tablist" aria-label="Language direction">
+          <button type="button" class="lang-dir-tab active" data-group="fromEnglish" role="tab" aria-selected="true">
+            Learn from English (18)
+          </button>
+          <button type="button" class="lang-dir-tab" data-group="toEnglish" role="tab" aria-selected="false">
+            Learn English from (6)
+          </button>
+        </div>
+
+        <div class="languages-grid" id="languages-grid"></div>
+      </div>
+    </section>
+
+    <!-- Free vs Pro -->
+    <section class="section" id="pro">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="section-kicker">Simple Pricing</p>
+          <h2 class="section-title">Start free. Upgrade if you want superpowers.</h2>
+          <p class="section-desc">
+            Litany's full spaced-repetition engine is free to try. Litany Pro unlocks AI insights, unlimited languages, cloud sync, and an ad-free experience.
+          </p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card">
+            <div class="plan-header">
+              <h3 class="plan-name">Litany Free</h3>
+              <span class="plan-badge">Free</span>
+            </div>
+            <p class="plan-tagline">Everything you need to build a daily spaced-repetition habit.</p>
+            <ul class="plan-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Full i + 1 SRS Engine</strong> with 14,000+ curated phrases</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Tap-to-Inspect Words</strong> with instant translations &amp; Pinyin</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Audio Playback &amp; Blur Mode</strong> for listening practice</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Streaks &amp; Heatmap Calendar</strong> to track daily consistency</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Skip-Ahead Setup</strong> so you start right at your level</span>
+              </li>
+            </ul>
+            <p class="plan-footnote">No account required to start learning.</p>
+          </article>
+
+          <article class="plan-card plan-pro">
+            <div class="plan-header">
+              <h3 class="plan-name">Litany Pro</h3>
+              <span class="plan-badge">Monthly or Annual</span>
+            </div>
+            <p class="plan-tagline">Unlock AI-powered explanations, faster pacing, and sync.</p>
+            <ul class="plan-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>AI Phrase Breakdowns</strong> — understand grammar chunk by chunk</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Conjugation &amp; Word Insights</strong> — verb tables, AI notes, and mnemonics</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Unlimited Languages</strong> — learn as many languages at once as you want</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Custom Speech &amp; Faster Pace</strong> — pick voices, speed, and custom daily caps</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Auto Cloud Sync</strong> — back up progress across devices automatically</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Ad-Free + Ultra &amp; Über Dark Modes</strong> — zero interruptions</span>
+              </li>
+            </ul>
+            <p class="plan-footnote">Managed securely through the Apple App Store or Google Play. Cancel anytime.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section class="section" id="download" style="padding-top: 12px;">
+      <div class="container">
+        <div class="cta-banner">
+          <img src="./icon.png" alt="Litany app icon" class="cta-icon" width="64" height="64" />
+          <h2>Start your first 5-minute session today.</h2>
+          <p>
+            Available on iPhone, iPad, and Android. Pick a language, set your pace, and let Litany handle the scheduling.
+          </p>
+          <div class="store-row">
+            <a
+              href="https://apps.apple.com/app/litany-language-learning/id1612470659"
+              class="store-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Download on the</span>
+                <span class="store-name">App Store</span>
+              </span>
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.amorfatite.litany"
+              class="store-btn store-btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Get it on</span>
+                <span class="store-name">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Litany</strong> · Crafted by Andrew Zuo
+      </div>
+      <div class="footer-links">
+        <a href="../">All Apps</a>
+        <a href="https://impure.github.io/privacy_policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="https://impure.github.io/Litany-Privacy-Policy/EULA.html" target="_blank" rel="noopener noreferrer">EULA</a>
+        <a href="https://www.reddit.com/message/compose/?to=azuredown" target="_blank" rel="noopener noreferrer">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

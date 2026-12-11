@@ -1,1 +1,341 @@
-Hello World
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apps by Andrew Zuo</title>
+  <meta
+    name="description"
+    content="Independent mobile apps crafted with care, starting with Litany — spaced repetition language learning."
+  />
+  <link rel="icon" type="image/png" href="./litany/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --border: rgba(15, 23, 42, 0.09);
+      --border-hover: rgba(0, 132, 255, 0.45);
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --brand: #0084ff;
+      --brand-soft: rgba(0, 132, 255, 0.1);
+      --shadow: 0 12px 34px -14px rgba(12, 40, 91, 0.14), 0 2px 6px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 24px 50px -16px rgba(12, 40, 91, 0.22), 0 4px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f17;
+        --surface: #121826;
+        --border: rgba(226, 232, 240, 0.09);
+        --border-hover: rgba(56, 163, 255, 0.5);
+        --text: #f1f5f9;
+        --text-secondary: #a8b5c8;
+        --text-muted: #7c8ba1;
+        --brand: #38a3ff;
+        --brand-soft: rgba(56, 163, 255, 0.14);
+        --shadow: 0 14px 36px -12px rgba(0, 0, 0, 0.55);
+        --shadow-hover: 0 24px 54px -14px rgba(0, 0, 0, 0.72);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(640px 380px at 85% 0%, rgba(0, 198, 255, 0.11), transparent 70%),
+        radial-gradient(520px 380px at 10% 15%, rgba(0, 132, 255, 0.09), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      padding: 64px 0 40px;
+    }
+
+    .kicker {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand);
+      margin: 0 0 12px;
+    }
+
+    h1 {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: clamp(2rem, 4.4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+      margin: 0 0 14px;
+    }
+
+    .intro {
+      margin: 0;
+      max-width: 560px;
+      font-size: 1.06rem;
+      color: var(--text-secondary);
+    }
+
+    main {
+      flex: 1;
+      padding-bottom: 72px;
+    }
+
+    /* App Cards Grid — add new app cards here as you build more landing pages */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 24px;
+    }
+
+    .app-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .app-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--border-hover);
+    }
+
+    .app-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 132, 255, 0.26);
+      flex-shrink: 0;
+    }
+
+    .app-meta h2 {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin: 0 0 3px;
+    }
+
+    .app-category {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .app-desc {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+    }
+
+    .app-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand);
+    }
+
+    .app-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      background: var(--brand);
+      color: #ffffff;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      transition: filter 0.16s ease, transform 0.16s ease;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.07);
+      transform: translateY(-1px);
+    }
+
+    .store-link {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 9px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .store-link:hover {
+      color: var(--text);
+      border-color: var(--border-hover);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    @media (max-width: 520px) {
+      .apps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        padding: 44px 0 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <p class="kicker">Andrew Zuo · Apps</p>
+      <h1>Independent Apps</h1>
+      <p class="intro">
+        Focused tools designed to get out of your way and help you learn, read, and get things done faster.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="apps-grid" aria-label="App directory">
+        <article class="app-card">
+          <div class="app-top">
+            <img src="./litany/icon.png" alt="Litany app icon" class="app-icon" width="64" height="64" />
+            <div class="app-meta">
+              <h2>Litany</h2>
+              <div class="app-category">Language Learning · Spaced Repetition</div>
+            </div>
+          </div>
+
+          <p class="app-desc">
+            Combines the speed of Anki with curated i + 1 sentence mining. Master 18+ languages through word-level spaced repetition, audio playback, and AI phrase breakdowns.
+          </p>
+
+          <div class="app-tags">
+            <span class="tag">iOS</span>
+            <span class="tag">Android</span>
+            <span class="tag">18+ Languages</span>
+          </div>
+
+          <div class="app-actions">
+            <a href="./litany/" class="btn-primary">
+              Explore Litany
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a
+              href="https://apps.apple.com/app/litany-language-learning/id1612470659"
+              class="store-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              App Store
+            </a>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.amorfatite.litany"
+              class="store-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Play
+            </a>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>Andrew Zuo</div>
+      <div class="footer-links">
+        <a href="https://impure.github.io/privacy_policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="https://www.reddit.com/message/compose/?to=azuredown" target="_blank" rel="noopener noreferrer">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
