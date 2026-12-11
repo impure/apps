@@ -449,4 +449,57 @@
   });
 
   renderLanguages("fromEnglish");
+
+  /* ========================================================================
+     Feature Vignettes (Interactive Blur Preview + Heatmap Grid)
+     ======================================================================== */
+  const vigBlurToggle = document.getElementById("vig-blur-toggle");
+  const vigBlurCard = document.getElementById("vig-blur-card");
+  const vigBlurPhrase = document.getElementById("vig-blur-phrase");
+  const vigBlurHint = document.getElementById("vig-blur-hint");
+  let vigBlurred = true;
+
+  function syncVigBlur() {
+    if (!vigBlurToggle || !vigBlurPhrase || !vigBlurHint) return;
+    vigBlurToggle.classList.toggle("is-on", vigBlurred);
+    vigBlurToggle.setAttribute("aria-pressed", String(vigBlurred));
+    vigBlurPhrase.classList.toggle("is-blurred", vigBlurred);
+    vigBlurHint.textContent = vigBlurred ? "Tap to unblur" : "Tap to blur again";
+  }
+
+  if (vigBlurToggle) {
+    vigBlurToggle.addEventListener("click", () => {
+      vigBlurred = !vigBlurred;
+      syncVigBlur();
+    });
+  }
+
+  if (vigBlurCard) {
+    vigBlurCard.addEventListener("click", () => {
+      vigBlurred = !vigBlurred;
+      syncVigBlur();
+    });
+  }
+
+  document.querySelectorAll(".vig-speed-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".vig-speed-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+    });
+  });
+
+  const heatmapEl = document.getElementById("vig-heatmap");
+  if (heatmapEl) {
+    // 5 rows x 16 cols realistic daily review pattern (ending on a 19-day streak)
+    const levels = [
+      0, 1, 2, 1, 0, 2, 3, 2, 1, 0, 1, 2, 3, 2, 3, 4,
+      1, 2, 3, 2, 1, 1, 2, 0, 2, 3, 2, 1, 2, 4, 3, 3,
+      0, 1, 1, 3, 2, 0, 1, 2, 3, 2, 2, 3, 4, 3, 2, 4,
+      2, 3, 2, 1, 0, 2, 3, 4, 2, 1, 3, 2, 3, 3, 4, 3,
+      1, 0, 2, 2, 1, 3, 2, 1, 2, 3, 4, 3, 2, 4, 3, 4
+    ];
+    heatmapEl.innerHTML = levels
+      .map((lvl) => `<span class="hm-cell${lvl ? ` l${lvl}` : ""}"></span>`)
+      .join("");
+  }
 })();

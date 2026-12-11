@@ -265,82 +265,136 @@
       </div>
     </section>
 
-    <!-- Features Bento -->
+    <!-- Features -->
     <section class="section" id="features">
       <div class="container">
         <div class="section-head">
-          <p class="section-kicker">Features</p>
-          <h2 class="section-title">Everything you need for daily fluency habits.</h2>
+          <p class="section-kicker">Inside the App</p>
+          <h2 class="section-title">Designed for real study sessions.</h2>
           <p class="section-desc">
-            Thoughtfully engineered for serious learners—from total beginners to experienced polyglots skipping straight to intermediate vocabulary.
+            No mascot nudges or bloated menus. Just the tools that actually help sentences stick.
           </p>
         </div>
 
-        <div class="features-grid">
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z" />
-              </svg>
+        <div class="feature-rows">
+          <!-- Feature 1: Listening & Blur -->
+          <div class="feature-row">
+            <div class="feature-copy">
+              <h3>Hear the sentence before you read it.</h3>
+              <p>
+                It's easy to fool yourself into thinking you know a phrase when the text is sitting right in front of you. Blur mode hides the foreign text so your ear does the work first. Tap to peek anytime, slow playback down, or pick a different device voice.
+              </p>
             </div>
-            <h3>AI Phrase Breakdowns &amp; Insights</h3>
-            <p>Unpack unfamiliar grammar chunk by chunk, explore verb conjugation tables, and read AI word notes and mnemonics right inside your review.</p>
-          </article>
+            <div class="feature-visual">
+              <div class="ui-vignette vignette-blur" id="vignette-blur">
+                <div class="vig-bar">
+                  <button type="button" class="vig-switch is-on" id="vig-blur-toggle" aria-pressed="true">
+                    <span class="vig-switch-track"><span class="vig-switch-thumb"></span></span>
+                    <span>Blur text</span>
+                  </button>
+                  <div class="vig-speed" role="group" aria-label="Playback speed">
+                    <button type="button" class="vig-speed-btn active" data-speed="0.75">0.75×</button>
+                    <button type="button" class="vig-speed-btn" data-speed="1.0">1.0×</button>
+                  </div>
+                </div>
+                <button type="button" class="vig-blur-card" id="vig-blur-card" aria-label="Toggle blurred text preview">
+                  <span class="vig-blur-phrase is-blurred" id="vig-blur-phrase">No sé por qué dijo eso.</span>
+                  <span class="vig-blur-hint" id="vig-blur-hint">Tap to unblur</span>
+                </button>
+                <div class="vig-wave" aria-hidden="true">
+                  <span style="height:8px"></span><span style="height:16px"></span><span style="height:22px"></span>
+                  <span style="height:12px"></span><span style="height:26px"></span><span style="height:18px"></span>
+                  <span style="height:10px"></span><span style="height:24px"></span><span style="height:15px"></span>
+                  <span style="height:20px"></span><span style="height:11px"></span><span style="height:17px"></span>
+                  <span style="height:8px"></span><span style="height:14px"></span><span style="height:9px"></span>
+                </div>
+              </div>
+            </div>
+          </div>
 
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
-                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
-              </svg>
+          <!-- Feature 2: Breakdowns & Conjugations -->
+          <div class="feature-row feature-row-reverse">
+            <div class="feature-copy">
+              <h3>Unpack grammar without leaving the card.</h3>
+              <p>
+                When a translation doesn't click right away, expand the review sheet for a chunk-by-chunk phrase breakdown, verb conjugation tables, or word notes and mnemonics. No switching out to a browser dictionary in the middle of a session.
+              </p>
             </div>
-            <h3>Listening-First Audio &amp; Blur</h3>
-            <p>Train real comprehension by blurring the sentence until you hear it spoken aloud. Choose custom voices and adjust playback speed anytime.</p>
-          </article>
+            <div class="feature-visual">
+              <div class="ui-vignette vignette-breakdown">
+                <div class="vig-sheet-handle" aria-hidden="true"></div>
+                <div class="vig-label">Phrase breakdown</div>
+                <div class="vig-chunks">
+                  <div class="vig-chunk">
+                    <span class="vig-chunk-src">No sé</span>
+                    <span class="vig-chunk-dst">I don't know</span>
+                  </div>
+                  <div class="vig-chunk">
+                    <span class="vig-chunk-src">por qué</span>
+                    <span class="vig-chunk-dst">why</span>
+                  </div>
+                  <div class="vig-chunk">
+                    <span class="vig-chunk-src">dijo eso</span>
+                    <span class="vig-chunk-dst">she said that</span>
+                  </div>
+                </div>
+                <div class="vig-conj">
+                  <span class="vig-conj-verb">decir · past</span>
+                  <div class="vig-conj-forms">
+                    <span>yo <strong>dije</strong></span>
+                    <span>tú <strong>dijiste</strong></span>
+                    <span class="is-match">él/ella <strong>dijo</strong></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
 
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
-              </svg>
+          <!-- Feature 3: Heatmap & Real Word Counts -->
+          <div class="feature-row">
+            <div class="feature-copy">
+              <h3>Progress measured in words, not XP.</h3>
+              <p>
+                Skip the leaderboards and cartoon hearts. Litany tracks how many unique words you've encountered and mastered, paired with a GitHub-style review heatmap that shows every day you put in the work.
+              </p>
             </div>
-            <h3>Skip-Ahead &amp; Custom Pace</h3>
-            <p>Already know the basics? Skip ahead by word frequency tier during setup, and dial in how many new words you want to learn each day.</p>
-          </article>
+            <div class="feature-visual">
+              <div class="ui-vignette vignette-heatmap">
+                <div class="vig-stats-row">
+                  <div>
+                    <div class="vig-stat-num">1,420</div>
+                    <div class="vig-stat-lbl">words seen</div>
+                  </div>
+                  <div>
+                    <div class="vig-stat-num">19 days</div>
+                    <div class="vig-stat-lbl">current streak</div>
+                  </div>
+                  <div class="vig-milestone">Beginner → Intermediate</div>
+                </div>
+                <div class="vig-heatmap" id="vig-heatmap" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
 
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
-                <line x1="16" y1="2" x2="16" y2="6" />
-                <line x1="8" y1="2" x2="8" y2="6" />
-                <line x1="3" y1="10" x2="21" y2="10" />
-              </svg>
-            </div>
-            <h3>Heatmap Calendar &amp; Streaks</h3>
-            <p>Watch your vocabulary grow with a contribution-style review heatmap, daily streaks, session history, and word mastery stats.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
-              </svg>
-            </div>
-            <h3>Offline-Ready &amp; Cloud Sync</h3>
-            <p>Review on flights, subways, or anywhere without a signal. Enable automatic cloud sync to back up and mirror progress across your devices.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-              </svg>
-            </div>
-            <h3>One-Handed &amp; Ultra Dark Modes</h3>
-            <p>Designed for comfortable daily sessions with left/right one-handed layouts plus Light, Dark, Ultra Dark, and AMOLED Über Dark themes.</p>
-          </article>
+        <!-- Compact Everyday Details Strip -->
+        <div class="details-strip">
+          <div class="detail-item">
+            <h4>Skip ahead at setup</h4>
+            <p>Not starting from scratch? Mark the top 500, 1,000, or 2,500 most common words as seen right away and set your own daily new-word cap.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Offline by default</h4>
+            <p>The entire phrase database lives on your phone. Review on flights or commutes, and turn on auto cloud sync if you use multiple devices.</p>
+          </div>
+          <div class="detail-item">
+            <h4>One-handed layouts</h4>
+            <p>Shift the review controls left or right so you can comfortably knock out a session with one thumb.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Four dark &amp; light themes</h4>
+            <p>Includes Light, Dark, Ultra Dark, and true-black AMOLED Über Dark for late-night reviews.</p>
+          </div>
         </div>
       </div>
     </section>
