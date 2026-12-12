@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stratum — Full-Text RSS Reader for News, Blogs &amp; YouTube</title>
+  <meta
+    name="description"
+    content="Stratum is a fast, full-text RSS reader for iOS, Android, macOS, and Web. Read complete articles offline, listen with text-to-speech queues, and summarize articles, YouTube videos, and discussions with AI."
+  />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Stratum — Full-Text RSS Reader" />
+  <meta
+    property="og:description"
+    content="Every feed in one calm, chronological stream. Full-text readability, offline reading, TTS queues, and AI summaries—no account required to start."
+  />
+  <meta property="og:image" content="./icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#e85d04" />
+
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="../" class="back-hub" aria-label="Back to All Apps">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5" />
+            <path d="m12 19-7-7 7-7" />
+          </svg>
+          <span>Apps</span>
+        </a>
+        <a href="#top" class="brand">
+          <img src="./icon.png" alt="Stratum icon" class="brand-icon" width="34" height="34" />
+          <span>Stratum</span>
+        </a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#sources">Sources</a>
+        <a href="#plans">Plans</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" /><path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" /><path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+        </button>
+        <a href="#download" class="btn-nav">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Full-Text RSS Reader · iOS, Android, Mac &amp; Web
+          </div>
+          <h1 class="hero-title">
+            Every feed.<br />
+            <span class="accent-text">Full text, zero noise.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Follow blogs, news sites, newsletters, GitHub releases, and YouTube channels in one chronological stream. Pull full articles on demand, listen hands-free with text-to-speech queues, and summarize long reads with AI—with no account required to start.
+          </p>
+
+          <div class="store-row">
+            <a
+              href="https://apps.apple.com/us/app/stratum-full-text-rss-reader/id6445805598"
+              class="store-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Download on the</span>
+                <span class="store-name">App Store</span>
+              </span>
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.amorfatite.keystone"
+              class="store-btn store-btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Get it on</span>
+                <span class="store-name">Google Play</span>
+              </span>
+            </a>
+
+            <a
+              href="https://stratum.web.app/"
+              class="store-btn store-btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Open the</span>
+                <span class="store-name">Web App</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="App highlights">
+            <div class="stat-item">
+              <span class="stat-value">50 Free Feeds</span>
+              <span class="stat-label">No account required</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Full-Text Reader</span>
+              <span class="stat-label">Inline or full screen</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Offline Ready</span>
+              <span class="stat-label">Stories &amp; image cache</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Stratum Reader Preview -->
+        <div class="demo-wrap">
+          <div class="demo-source-tabs" role="tablist" aria-label="Sample feed story">
+            <button type="button" class="source-tab active" data-story="article" role="tab" aria-selected="true">Tech Blog</button>
+            <button type="button" class="source-tab" data-story="hn" role="tab" aria-selected="false">Hacker News</button>
+            <button type="button" class="source-tab" data-story="youtube" role="tab" aria-selected="false">YouTube</button>
+          </div>
+
+          <div class="phone-shell">
+            <div class="phone-screen" id="demo-screen">
+              <div class="phone-topbar">
+                <div class="phone-feed-meta">
+                  <span class="unread-dot" aria-hidden="true"></span>
+                  <span id="demo-topbar-label">All Unread · 3 stories</span>
+                </div>
+                <button type="button" class="mode-pill" id="demo-fullscreen-btn" aria-pressed="false" title="Toggle full-screen reading mode">
+                  Full Screen: Off
+                </button>
+              </div>
+
+              <div class="reader-stage" id="demo-stage">
+                <article class="story-card" id="demo-card">
+                  <div class="story-header">
+                    <span class="story-favicon" id="demo-favicon" aria-hidden="true">B</span>
+                    <div class="story-source-wrap">
+                      <div class="story-source" id="demo-source">Bytecraft Journal</div>
+                      <div class="story-time" id="demo-time">14m ago · 4 min read</div>
+                    </div>
+                    <span class="story-badge" id="demo-badge">RSS</span>
+                  </div>
+
+                  <h3 class="story-headline" id="demo-headline"></h3>
+
+                  <div class="story-toolbar" role="toolbar" aria-label="Story actions">
+                    <button type="button" class="tool-btn" id="demo-readability-btn" aria-pressed="false">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                      </svg>
+                      <span id="demo-readability-label">Full Text</span>
+                    </button>
+                    <button type="button" class="tool-btn" id="demo-ai-btn" aria-pressed="false">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" />
+                      </svg>
+                      <span id="demo-ai-label">AI Summary</span>
+                    </button>
+                    <button type="button" class="tool-btn" id="demo-tts-btn" aria-pressed="false">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="5 3 19 12 5 21 5 3" />
+                      </svg>
+                      <span id="demo-tts-label">Listen</span>
+                    </button>
+                  </div>
+
+                  <div class="story-ai-box" id="demo-ai-box" hidden></div>
+                  <div class="story-media-box" id="demo-media-box" hidden></div>
+                  <div class="story-body" id="demo-body"></div>
+                </article>
+
+                <div class="next-story-peek" id="demo-peek">
+                  <span class="peek-stripe" aria-hidden="true"></span>
+                  <div class="peek-copy">
+                    <span class="peek-source" id="demo-peek-source"></span>
+                    <span class="peek-title" id="demo-peek-title"></span>
+                  </div>
+                </div>
+
+                <div class="tts-mini-bar" id="demo-tts-bar" hidden>
+                  <div class="tts-mini-row">
+                    <span class="tts-mini-dot" aria-hidden="true"></span>
+                    <span class="tts-mini-title" id="demo-tts-title">Reading aloud · 1.2×</span>
+                    <button type="button" class="tts-mini-stop" id="demo-tts-stop">Stop</button>
+                  </div>
+                  <div class="tts-mini-track" aria-hidden="true">
+                    <div class="tts-mini-fill" id="demo-tts-fill"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="demo-caption">
+            Interactive preview — toggle Full Text Readability, try AI Summary, switch to Full Screen, or press Listen.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">The Reader</p>
+          <h2 class="section-title">Take back your attention from algorithms.</h2>
+          <p class="section-desc">
+            No engagement traps, no mystery ranking, and no forced sign-up wall. Just the writers, publications, and channels you choose—presented in clean chronological order.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01 · INSTANT START</span>
+            <h3>Open and subscribe in seconds</h3>
+            <p>
+              Launch straight into curated feed discovery or paste any website, Substack, GitHub repo, or YouTube URL. Import an OPML file anytime, and link an Apple, Google, or email account later whenever you want multi-device sync.
+            </p>
+            <div class="step-visual" aria-hidden="true">
+              <span class="mini-pill">No Sign-Up</span>
+              <span class="mini-pill">OPML Import</span>
+              <span class="mini-pill highlight">Auto Discovery</span>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">02 · FULL-TEXT MODE</span>
+            <h3>Read the whole story, not a teaser</h3>
+            <p>
+              Tired of feeds that cut off after two sentences? Tap Readability to extract the clean full article right inside Stratum—inline in your feed or in distraction-free full-screen mode—or turn on Auto-Readability per feed.
+            </p>
+            <div class="step-visual" aria-hidden="true">
+              <span class="mini-pill">Readability</span>
+              <span class="mini-pill">Full Screen</span>
+              <span class="mini-pill highlight">Offline Cache</span>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">03 · LISTEN OR SUMMARIZE</span>
+            <h3>Keep up even when you're busy</h3>
+            <p>
+              Turn your morning unread list into a personal podcast with Auto Read text-to-speech queues, or generate crisp AI summaries of long articles, PDFs, YouTube videos, and Hacker News comment threads.
+            </p>
+            <div class="step-visual" aria-hidden="true">
+              <span class="mini-pill">TTS Queue</span>
+              <span class="mini-pill">YT Summaries</span>
+              <span class="mini-pill highlight">Comment Insights</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="compare-strip" aria-label="How Stratum compares">
+          <div class="compare-col">
+            <h4>Algorithmic Feeds</h4>
+            <p>Optimized for outrage and endless scrolling. Great writers get buried while low-effort posts hijack your timeline.</p>
+          </div>
+          <div class="compare-col">
+            <h4>Barebones RSS Apps</h4>
+            <p>Clean lists, but truncated excerpts force you into ad-heavy browser tabs—and local-only apps leave your desktop out of sync.</p>
+          </div>
+          <div class="compare-col is-stratum">
+            <h4>Stratum <span class="badge-stratum">Best of both</span></h4>
+            <p>Calm, chronological reading with built-in full-text extraction, offline image caching, cross-device sync, TTS queues, and optional AI summaries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Inside the App</p>
+          <h2 class="section-title">Crafted for everyday reading and power workflows.</h2>
+          <p class="section-desc">
+            Fast inline cards when you want to skim. Full-screen readability, audio queues, and AI summaries when you want to go deep.
+          </p>
+        </div>
+
+        <div class="feature-rows">
+          <!-- Feature 1: Full-Text Readability -->
+          <div class="feature-row">
+            <div class="feature-copy">
+              <h3>Turn truncated RSS snippets into clean full articles.</h3>
+              <p>
+                Many publications only put a one-paragraph summary in their feed. Stratum fetches and strips the clutter on demand—free on every story—so you can read complete articles with crisp typography inline or in full-screen view. Plus unlocks Auto-Readability to load full text automatically for any feed.
+              </p>
+            </div>
+            <div class="feature-visual">
+              <div class="ui-vignette vignette-readability">
+                <div class="vig-bar">
+                  <button type="button" class="vig-switch is-on" id="vig-reader-toggle" aria-pressed="true">
+                    <span class="vig-switch-track"><span class="vig-switch-thumb"></span></span>
+                    <span>Full-Text Readability</span>
+                  </button>
+                  <span class="vig-pill" id="vig-reader-pill">Full article</span>
+                </div>
+                <div class="vig-article-box">
+                  <div class="vig-article-title">Why Small Tools Outlast Big Platforms</div>
+                  <p class="vig-article-text" id="vig-reader-text">
+                    Most software starts simple and slowly accretes menus, feeds, and notifications until the original job gets buried. When your reader pulls only the essay—no pop-ups, sticky headers, or sidebar clutter—reading on a phone starts feeling like reading a book again.
+                  </p>
+                </div>
+                <div class="vig-article-foot">
+                  <span class="vig-meta">Cached offline · Images preloaded</span>
+                  <span class="vig-meta-accent">Auto-Readability available</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 2: AI Summaries -->
+          <div class="feature-row feature-row-reverse">
+            <div class="feature-copy">
+              <h3>Summarize articles, YouTube videos, PDFs, and discussions.</h3>
+              <p>
+                Short on time? Stratum Pro generates structured AI summaries for long essays, linked PDFs, YouTube videos, and Hacker News or Slashdot comment sections—so you get the key arguments and takeaways before deciding where to spend twenty minutes.
+              </p>
+            </div>
+            <div class="feature-visual">
+              <div class="ui-vignette vignette-ai">
+                <div class="vig-tabs" role="tablist" aria-label="AI summary types">
+                  <button type="button" class="vig-tab active" data-ai="article" role="tab" aria-selected="true">Article</button>
+                  <button type="button" class="vig-tab" data-ai="youtube" role="tab" aria-selected="false">YouTube</button>
+                  <button type="button" class="vig-tab" data-ai="comments" role="tab" aria-selected="false">Comments</button>
+                </div>
+                <div class="vig-ai-card">
+                  <div class="vig-ai-head">
+                    <span class="vig-ai-spark" aria-hidden="true">✦</span>
+                    <span class="vig-label" id="vig-ai-kicker" style="margin-bottom: 0;">AI Article Summary</span>
+                  </div>
+                  <div class="vig-ai-title" id="vig-ai-title">SQLite at the Edge: Lessons from 10M Syncs</div>
+                  <ul class="vig-ai-points" id="vig-ai-points"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 3: TTS & Auto Read Queue -->
+          <div class="feature-row">
+            <div class="feature-copy">
+              <h3>Listen to your feeds like a custom podcast.</h3>
+              <p>
+                Queue stories for your walk or commute with Text-to-Speech and Auto Read. Stratum skips long code blocks, reads alt text when helpful, lets you prefer AI summaries for rapid briefings, and supports background audio controls on your lock screen.
+              </p>
+            </div>
+            <div class="feature-visual">
+              <div class="ui-vignette vignette-tts">
+                <div class="vig-tts-now">
+                  <div class="vig-tts-top">
+                    <div>
+                      <div class="vig-label" style="margin-bottom: 4px;">Now Playing · Auto Read Queue</div>
+                      <div class="vig-tts-title" id="vig-tts-title">Designing Local-First Sync Engines</div>
+                    </div>
+                    <button type="button" class="vig-play-btn" id="vig-tts-play" aria-pressed="false" aria-label="Toggle sample playback">
+                      <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                      <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" /><rect x="14" y="4" width="4" height="16" /></svg>
+                    </button>
+                  </div>
+                  <div class="vig-tts-progress" aria-hidden="true">
+                    <div class="vig-tts-bar" id="vig-tts-bar"></div>
+                  </div>
+                  <div class="vig-tts-controls">
+                    <span class="vig-meta" id="vig-tts-status">Paused · 3 stories in queue</span>
+                    <div class="vig-speed" role="group" aria-label="Speech speed">
+                      <button type="button" class="vig-speed-btn" data-speed="1.0">1.0×</button>
+                      <button type="button" class="vig-speed-btn active" data-speed="1.2">1.2×</button>
+                      <button type="button" class="vig-speed-btn" data-speed="1.5">1.5×</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="vig-queue-list">
+                  <div class="vig-queue-item is-active">
+                    <span class="q-index">1</span>
+                    <span>Designing Local-First Sync Engines</span>
+                  </div>
+                  <div class="vig-queue-item">
+                    <span class="q-index">2</span>
+                    <span>Inside Modern Browser Rendering Pipelines</span>
+                  </div>
+                  <div class="vig-queue-item">
+                    <span class="q-index">3</span>
+                    <span>Weekly Hardware &amp; Silicon Roundup</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Everyday Details Strip -->
+        <div class="details-strip">
+          <div class="detail-item">
+            <h4>No account required</h4>
+            <p>Start reading immediately with an anonymous account. Link Apple, Google, or email in Settings anytime to back up and sync across devices.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Offline &amp; image cache</h4>
+            <p>Stories and images sync into a fast local SQLite cache on your device so articles open instantly on planes, trains, and spotty connections.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Organize your way</h4>
+            <p>Group feeds in folders, save to your Reading List or custom archives, share curated archives as RSS feeds, snooze stories, or pin favorites.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Tailored typography</h4>
+            <p>Switch between Light, Dark, and Material You adaptive themes, toggle Serif fonts, scale text independently, and use Stratum in 27 languages.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported Sources -->
+    <section class="section section-alt" id="sources">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Follow Anything</p>
+          <h2 class="section-title">More than just traditional blogs.</h2>
+          <p class="section-desc">
+            Paste almost any URL and Stratum automatically discovers the underlying RSS or Atom feed—plus adds smart playback and parsing mods for popular platforms.
+          </p>
+        </div>
+
+        <div class="sources-grid">
+          <div class="source-card">
+            <span class="source-icon" aria-hidden="true">📰</span>
+            <div>
+              <h4>News &amp; Independent Blogs</h4>
+              <p>Full RSS &amp; Atom support with auto-discovery, hero images, and one-tap Readability.</p>
+            </div>
+          </div>
+          <div class="source-card">
+            <span class="source-icon" aria-hidden="true">▶️</span>
+            <div>
+              <h4>YouTube Channels</h4>
+              <p>Subscribe by channel URL, watch in the built-in player, control playback speed, and summarize videos.</p>
+            </div>
+          </div>
+          <div class="source-card">
+            <span class="source-icon" aria-hidden="true">✉️</span>
+            <div>
+              <h4>Substack &amp; Newsletters</h4>
+              <p>Keep long-form newsletters out of your email inbox and read them alongside your favorite blogs.</p>
+            </div>
+          </div>
+          <div class="source-card">
+            <span class="source-icon" aria-hidden="true">💬</span>
+            <div>
+              <h4>Hacker News &amp; Slashdot</h4>
+              <p>Direct article links plus quick access to discussions and AI comment-section summaries.</p>
+            </div>
+          </div>
+          <div class="source-card">
+            <span class="source-icon" aria-hidden="true">🐙</span>
+            <div>
+              <h4>GitHub Profiles &amp; Releases</h4>
+              <p>Track repository releases, tags, branches, discussions, and developer activity automatically.</p>
+            </div>
+          </div>
+          <div class="source-card">
+            <span class="source-icon" aria-hidden="true">📦</span>
+            <div>
+              <h4>OPML &amp; Shareable Archives</h4>
+              <p>Bring your existing subscriptions in seconds with OPML import/export, or publish custom archives as feeds.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free / Plus / Pro Plans -->
+    <section class="section" id="plans">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="section-kicker">Simple Pricing</p>
+          <h2 class="section-title">Start free. Scale up when you want more.</h2>
+          <p class="section-desc">
+            Stratum Free gives you a fast, full-text RSS reader with zero ads and no account required. Upgrade to Plus for power workflows or Pro for AI summaries.
+          </p>
+        </div>
+
+        <div class="plans-grid">
+          <!-- Free -->
+          <article class="plan-card">
+            <div class="plan-header">
+              <h3 class="plan-name">Stratum Free</h3>
+              <span class="plan-badge">Free</span>
+            </div>
+            <p class="plan-tagline">A complete, ad-free RSS reader right out of the box.</p>
+            <ul class="plan-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Up to 50 Feeds</strong> with folders &amp; OPML import/export</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Full-Text Readability</strong> &amp; distraction-free full-screen mode</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Offline Stories &amp; Image Precache</strong> for fast offline reading</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Built-In YouTube Player</strong>, Feed Mods &amp; custom link opening</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Reading List, Recently Read &amp; Push Notifications</strong></span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Web App &amp; Optional Cloud Sync</strong> across devices</span>
+              </li>
+            </ul>
+            <p class="plan-footnote">No account required. 30-day unread history included.</p>
+          </article>
+
+          <!-- Plus -->
+          <article class="plan-card">
+            <div class="plan-header">
+              <h3 class="plan-name">Stratum Plus</h3>
+              <span class="plan-badge">Power Reader</span>
+            </div>
+            <p class="plan-tagline">Automation, audio listening, and room for massive feed lists.</p>
+            <ul class="plan-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Up to 2,500 Feeds</strong> &amp; unlimited unread history</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Auto-Readability</strong> — fetch full text automatically per feed</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Text-to-Speech, Queue &amp; Auto Read</strong> hands-free playlists</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Custom Archive Groups &amp; Archive Sharing</strong> as RSS feeds</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Snooze, Pin &amp; Custom URLs</strong> to manage your reading workflow</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>YouTube Playback Speed</strong> &amp; extended Cloud Fetch</span>
+              </li>
+            </ul>
+            <p class="plan-footnote">Monthly or annual subscription via App Store or Google Play.</p>
+          </article>
+
+          <!-- Pro -->
+          <article class="plan-card plan-pro">
+            <div class="plan-header">
+              <h3 class="plan-name">Stratum Pro</h3>
+              <span class="plan-badge">Plus + AI</span>
+            </div>
+            <p class="plan-tagline">Everything in Plus, supercharged with AI summaries.</p>
+            <ul class="plan-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Up to 5,000 Feeds</strong> plus every Stratum Plus feature</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Article &amp; PDF AI Summaries</strong> — distill long reads in seconds</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>YouTube Video Summaries</strong> — get key points before watching</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Auto AI Summaries</strong> generated automatically per feed</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Comment Section Summaries</strong> for Hacker News &amp; Slashdot</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Custom WebView</strong> with built-in page summarization &amp; TTS</span>
+              </li>
+            </ul>
+            <p class="plan-footnote">Managed securely through Apple App Store or Google Play. Cancel anytime.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section class="section" id="download" style="padding-top: 12px;">
+      <div class="container">
+        <div class="cta-banner">
+          <img src="./icon.png" alt="Stratum app icon" class="cta-icon" width="64" height="64" />
+          <h2>Read the web on your own terms.</h2>
+          <p>
+            Available on iPhone, iPad, Mac, Android, and Web. Jump straight into your feeds—no login wall required.
+          </p>
+          <div class="store-row">
+            <a
+              href="https://apps.apple.com/us/app/stratum-full-text-rss-reader/id6445805598"
+              class="store-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Download on the</span>
+                <span class="store-name">App Store</span>
+              </span>
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.amorfatite.keystone"
+              class="store-btn store-btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Get it on</span>
+                <span class="store-name">Google Play</span>
+              </span>
+            </a>
+
+            <a
+              href="https://stratum.web.app/"
+              class="store-btn store-btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Open the</span>
+                <span class="store-name">Web App</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Stratum</strong> · Crafted by Andrew Zuo
+      </div>
+      <div class="footer-links">
+        <a href="../">All Apps</a>
+        <a href="https://stratum.web.app/" target="_blank" rel="noopener noreferrer">Web App</a>
+        <a href="https://impure.github.io/Litany-Privacy-Policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="https://impure.github.io/Litany-Privacy-Policy/EULA.html" target="_blank" rel="noopener noreferrer">EULA</a>
+        <a href="https://www.reddit.com/message/compose/?to=azuredown" target="_blank" rel="noopener noreferrer">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
