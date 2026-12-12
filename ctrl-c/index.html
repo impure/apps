@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ctrl C / Cmd C — Narrative Programming Idle Game</title>
+  <meta
+    name="description"
+    content="Ctrl C (Android) / Cmd C (iOS) is a story-driven programming idle game with 16+ handcrafted chapters, fresh prestige mechanics, team chat cutscenes, and a built-in level editor."
+  />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ctrl C / Cmd C — Narrative Programming Idle Game" />
+  <meta
+    property="og:description"
+    content="Copy, paste, and rewrite the stack. 16+ handcrafted chapters, unique mechanics, an open-source conspiracy, and a built-in level editor."
+  />
+  <meta property="og:image" content="./icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#f2740d" />
+
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="../" class="back-hub" aria-label="Back to All Apps">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5" />
+            <path d="m12 19-7-7 7-7" />
+          </svg>
+          <span>Apps</span>
+        </a>
+        <a href="#top" class="brand">
+          <img src="./icon.png" alt="Ctrl C / Cmd C icon" class="brand-icon" width="34" height="34" />
+          <span>Ctrl C <span class="brand-sep">/</span> Cmd C</span>
+        </a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#gameplay">Gameplay</a>
+        <a href="#features">Features</a>
+        <a href="#chapters">Chapters</a>
+        <a href="#pro">Free &amp; Pro</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" /><path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" /><path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+        </button>
+        <a href="#download" class="btn-nav">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Narrative Programming Idle Game · iOS &amp; Android
+          </div>
+          <h1 class="hero-title">
+            Copy. Paste.<br />
+            <span class="accent-text">Rewrite the stack.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Your boss's developer just quit and handed you the website. Start with nothing but Stacklandia and scale your way through 16+ handcrafted chapters, shifting prestige systems, an open-source conspiracy, and a built-in level editor.
+          </p>
+
+          <div class="store-row">
+            <a
+              href="https://apps.apple.com/app/cmd-c-an-idle-game/id1606426386"
+              class="store-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Cmd C on the</span>
+                <span class="store-name">App Store</span>
+              </span>
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.amorfatite.pretentious"
+              class="store-btn store-btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Ctrl C on</span>
+                <span class="store-name">Google Play</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Game highlights">
+            <div class="stat-item">
+              <span class="stat-value">16+ Chapters</span>
+              <span class="stat-label">Across 5 story acts</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Level Editor</span>
+              <span class="stat-label">Build &amp; share custom levels</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Offline &amp; Accessible</span>
+              <span class="stat-label">VoiceOver &amp; TalkBack ready</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Chapter 1 Mini-Simulator -->
+        <div class="demo-wrap">
+          <div class="demo-mode-tabs" role="tablist" aria-label="Shortcut style">
+            <button type="button" class="mode-tab active" data-mode="ctrl" role="tab" aria-selected="true">Ctrl C (Android)</button>
+            <button type="button" class="mode-tab" data-mode="cmd" role="tab" aria-selected="false">Cmd C (iOS)</button>
+          </div>
+
+          <div class="phone-shell">
+            <div class="phone-screen">
+              <div class="phone-topbar">
+                <div class="phone-chapter-label">
+                  <span class="chapter-dot" aria-hidden="true"></span>
+                  <span>Ch. 1 · Stacklandia</span>
+                </div>
+                <button type="button" class="overclock-pill" id="demo-overclock-btn" aria-pressed="false">
+                  Overclock: Off
+                </button>
+              </div>
+
+              <div class="game-stage">
+                <!-- Primary Stat + Copy/Paste Card -->
+                <div class="code-card">
+                  <div class="card-header-row">
+                    <span class="stat-tag" id="demo-knowledge-tag">Knowledge: 0 (+0%)</span>
+                    <span class="rate-tag" id="demo-rate">0.0/s</span>
+                  </div>
+
+                  <div class="lines-readout">
+                    <div class="lines-label">Lines of Code</div>
+                    <div class="lines-value-row">
+                      <span class="lines-value" id="demo-lines">0</span>
+                      <span class="paste-pop" id="demo-pop" aria-hidden="true"></span>
+                    </div>
+                  </div>
+
+                  <div class="keycap-row" role="group" aria-label="Copy and paste controls">
+                    <div class="keycap keycap-mod" id="demo-mod-key" aria-hidden="true">Ctrl</div>
+                    <button type="button" class="keycap keycap-btn" id="demo-copy-btn">
+                      <span class="key-letter">C</span>
+                      <span class="key-sub">Copy</span>
+                    </button>
+                    <button type="button" class="keycap keycap-btn keycap-paste" id="demo-paste-btn">
+                      <span class="key-letter">V</span>
+                      <span class="key-sub">Paste</span>
+                    </button>
+                  </div>
+                  <div class="clipboard-hint" id="demo-clipboard-hint">
+                    Tap <strong>C</strong> then <strong>V</strong> for 2× paste (or press real keys)
+                  </div>
+                </div>
+
+                <!-- Generators List -->
+                <div class="generators-panel" id="demo-generators"></div>
+
+                <!-- Prestige Row -->
+                <button type="button" class="rewrite-btn" id="demo-rewrite-btn" disabled>
+                  <span>Rewrite for Knowledge</span>
+                  <span class="rewrite-sub" id="demo-rewrite-sub">Reach 100 lines</span>
+                </button>
+
+                <div class="game-toast" id="demo-toast" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+
+          <p class="demo-caption">
+            Playable mini-preview of Chapter 1 — copy-paste code, buy keyboards, toggle 2× Overclock, and Rewrite.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Gameplay Loop -->
+    <section class="section section-alt" id="gameplay">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">The Loop</p>
+          <h2 class="section-title">An idle game that actually evolves.</h2>
+          <p class="section-desc">
+            Instead of stretching one calculator across thousands of identical hours, Ctrl C / Cmd C breaks progression into distinct chapters—each with its own resources, prestige layers, and satire of software culture.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01 · COPY &amp; AUTOMATE</span>
+            <h3>Start with zero coding skills</h3>
+            <p>
+              Hold Ctrl or Cmd, tap C then V, and paste your first lines from Stacklandia. Buy Mice, Clickier Keyboards, RGB Keyboards, and Macros until automation takes over the grind.
+            </p>
+            <div class="step-visual" aria-hidden="true">
+              <span class="mini-pill">Mouse</span>
+              <span class="mini-pill">RGB Keyboard</span>
+              <span class="mini-pill highlight">Auto-Buy</span>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">02 · REWRITE &amp; PRESTIGE</span>
+            <h3>Fresh mechanics every chapter</h3>
+            <p>
+              Master multi-layer prestiges that fit the chapter's theme—from Rewrites and Promotions to Series A–C funding rounds, Git Rebases, Liquiding shares, and Rewriting in Rust.
+            </p>
+            <div class="step-visual" aria-hidden="true">
+              <span class="mini-pill">Rewrite</span>
+              <span class="mini-pill">Series A</span>
+              <span class="mini-pill highlight">Git Rebase</span>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">03 · UNCOVER THE STORY</span>
+            <h3>Follow the open-source conspiracy</h3>
+            <p>
+              Between milestones, team-chat scenes unfold a sharp, funny storyline about cloud monopolies, software licenses, ambitious founders, and a looming event known as The Great Reset.
+            </p>
+            <div class="step-visual" aria-hidden="true">
+              <span class="mini-pill">5 Acts</span>
+              <span class="mini-pill">#general</span>
+              <span class="mini-pill highlight">16+ Chapters</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="compare-strip" aria-label="How Ctrl C / Cmd C compares">
+          <div class="compare-col">
+            <h4>Endless Clickers</h4>
+            <p>Fun for twenty minutes, then numbers inflate forever on the exact same screen with no payoff or new rules.</p>
+          </div>
+          <div class="compare-col">
+            <h4>Pure Story Games</h4>
+            <p>Memorable writing, but no systems to optimize, no prestiges to time, and nothing ticking while your phone is in your pocket.</p>
+          </div>
+          <div class="compare-col is-featured">
+            <h4>Ctrl C / Cmd C <span class="badge-featured">Best of both</span></h4>
+            <p>Bite-sized incremental chapters that constantly introduce fresh mechanics, tied together by a complete tech-industry narrative.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Inside the Game</p>
+          <h2 class="section-title">Built for tinkerers and completionists.</h2>
+          <p class="section-desc">
+            Deep enough to optimize, quick to pick up between meetings, and extensible enough to build your own chapters.
+          </p>
+        </div>
+
+        <div class="feature-rows">
+          <!-- Feature 1: Slack-style Story -->
+          <div class="feature-row">
+            <div class="feature-copy">
+              <h3>A satirical tech thriller told in team chat.</h3>
+              <p>
+                Every act unfolds through snappy workspace messages with memorable characters—from your clueless Bossman and Relentless Web Services' Jeff Bicho to open-source zealots and kernel legends. Replay any conversation anytime from the menu.
+              </p>
+            </div>
+            <div class="feature-visual">
+              <div class="ui-vignette vignette-chat">
+                <div class="chat-header">
+                  <div class="chat-channel">
+                    <span class="chat-hash">#</span>
+                    <span>introduction</span>
+                  </div>
+                  <span class="chat-step" id="chat-step">3 / 6</span>
+                </div>
+                <div class="chat-feed" id="chat-feed" aria-live="polite"></div>
+                <div class="chat-controls">
+                  <button type="button" class="chat-next-btn" id="chat-next-btn">Next message</button>
+                  <button type="button" class="chat-reset-btn" id="chat-reset-btn">Replay</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 2: Built-in Level Editor -->
+          <div class="feature-row feature-row-reverse">
+            <div class="feature-copy">
+              <h3>Design and share your own idle chapters.</h3>
+              <p>
+                Unlock the full in-game Level Editor to define custom currencies, generators, cost curves, upgrades, persistent boosts, and win conditions. Beat your own level to set a par time, then publish it for other players to download and play.
+              </p>
+            </div>
+            <div class="feature-visual">
+              <div class="ui-vignette vignette-editor">
+                <div class="editor-topbar">
+                  <div>
+                    <div class="vig-label">Level Editor</div>
+                    <div class="editor-title">Startup Speedrun</div>
+                  </div>
+                  <span class="editor-par">Par · 04:12</span>
+                </div>
+
+                <div class="editor-vars">
+                  <span class="editor-var is-primary">var Lines</span>
+                  <span class="editor-var">var Coffee</span>
+                  <span class="editor-var">var Hype</span>
+                </div>
+
+                <div class="editor-block">
+                  <div class="editor-block-head">
+                    <span class="editor-block-name">Generator · Intern</span>
+                    <span class="editor-block-badge">Cost ×1.25</span>
+                  </div>
+                  <div class="editor-formula">
+                    <span>yields <strong>+4.2 Lines/s</strong></span>
+                    <span class="formula-sep">·</span>
+                    <span>boosted by <strong>+1% / Coffee</strong></span>
+                  </div>
+                </div>
+
+                <div class="editor-footer">
+                  <span class="editor-status"><span class="status-dot" aria-hidden="true"></span> Ready to publish</span>
+                  <span class="editor-community">Community Levels Browser</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 3: Completion Tokens & Difficulty Scaling -->
+          <div class="feature-row">
+            <div class="feature-copy">
+              <h3>Completion Tokens and escalating difficulty.</h3>
+              <p>
+                Beating a chapter awards Completion Tokens that multiply generator yields across your entire campaign. Ready for a tougher run? Crank up a chapter's difficulty multiplier to earn even more tokens and chase faster completion times.
+              </p>
+            </div>
+            <div class="feature-visual">
+              <div class="ui-vignette vignette-tokens">
+                <div class="vig-bar">
+                  <span class="vig-label" style="margin-bottom: 0;">Chapter Difficulty</span>
+                  <div class="vig-diff-group" role="group" aria-label="Select difficulty multiplier">
+                    <button type="button" class="vig-diff-btn" data-diff="1">1×</button>
+                    <button type="button" class="vig-diff-btn active" data-diff="2">2×</button>
+                    <button type="button" class="vig-diff-btn" data-diff="4">4×</button>
+                    <button type="button" class="vig-diff-btn" data-diff="8">8×</button>
+                  </div>
+                </div>
+
+                <div class="token-stats-grid">
+                  <div class="token-stat-box">
+                    <div class="token-stat-val" id="vig-tokens-val">2.00</div>
+                    <div class="token-stat-lbl">Primary Tokens</div>
+                  </div>
+                  <div class="token-stat-box is-accent">
+                    <div class="token-stat-val" id="vig-boost-val">1.62×</div>
+                    <div class="token-stat-lbl">Campaign Yield Boost</div>
+                  </div>
+                </div>
+
+                <div class="token-bar-wrap" aria-hidden="true">
+                  <div class="token-bar-fill" id="vig-token-bar" style="width: 48%;"></div>
+                </div>
+                <div class="token-footnote" id="vig-token-note">
+                  Each chapter's token boosts stack multiplicatively across the campaign.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Everyday Details Strip -->
+        <div class="details-strip">
+          <div class="detail-item">
+            <h4>True offline progress</h4>
+            <p>Close the app and let your generators run. Come back to an offline progress summary and pick up right where you left off.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Keyboard &amp; touch friendly</h4>
+            <p>Play one-handed on your phone, or plug in a keyboard and actually mash Ctrl/Cmd + C and V like a real developer.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Screen-reader accessible</h4>
+            <p>Built with dedicated VoiceOver &amp; TalkBack semantics and tap-correction options so blind and low-vision players can enjoy every chapter.</p>
+          </div>
+          <div class="detail-item">
+            <h4>Dark mode &amp; adaptive color</h4>
+            <p>Switch cleanly between warm Amber Light and Mango Dark themes, or match your phone's palette with Material You adaptive color.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campaign Acts & Chapters -->
+    <section class="section section-alt" id="chapters">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Campaign</p>
+          <h2 class="section-title">Five acts. Sixteen+ handcrafted chapters.</h2>
+          <p class="section-desc">
+            Go from frantically copy-pasting code at your first job to founding startups, battling cloud giants, and defending free software—with new chapters still in active development.
+          </p>
+        </div>
+
+        <div class="act-toggle-bar" role="tablist" aria-label="Campaign acts">
+          <button type="button" class="act-tab active" data-act="1" role="tab" aria-selected="true">Act 1</button>
+          <button type="button" class="act-tab" data-act="2" role="tab" aria-selected="false">Act 2</button>
+          <button type="button" class="act-tab" data-act="3" role="tab" aria-selected="false">Act 3</button>
+          <button type="button" class="act-tab" data-act="4" role="tab" aria-selected="false">Act 4</button>
+          <button type="button" class="act-tab" data-act="5" role="tab" aria-selected="false">Act 5</button>
+        </div>
+
+        <div class="act-panel" id="act-panel"></div>
+      </div>
+    </section>
+
+    <!-- Free vs Pro -->
+    <section class="section" id="pro">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="section-kicker">Fair Monetization</p>
+          <h2 class="section-title">Play the entire campaign free. Upgrade once if you want.</h2>
+          <p class="section-desc">
+            Every story chapter and the Level Editor are playable for free. A single optional one-time Pro Unlock removes ad boosts and permanently supercharges your progress.
+          </p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card">
+            <div class="plan-header">
+              <h3 class="plan-name">Free to Play</h3>
+              <span class="plan-badge">Free</span>
+            </div>
+            <p class="plan-tagline">The complete narrative idle experience with no paywalls.</p>
+            <ul class="plan-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>All 16+ Story Chapters</strong> across 5 acts, plus future chapter updates</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Level Editor &amp; Custom Levels</strong> — build, publish, and play community levels</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Offline Progress &amp; Cloud Transfer</strong> — keep earning while away</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Optional Overclock Boost</strong> — stack up to 24 hours of 2× speed via rewarded ads</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Replayable Difficulty &amp; Completion Tokens</strong> for endless optimization</span>
+              </li>
+            </ul>
+            <p class="plan-footnote">No account required to play.</p>
+          </article>
+
+          <article class="plan-card plan-pro">
+            <div class="plan-header">
+              <h3 class="plan-name">Pro Unlock</h3>
+              <span class="plan-badge">One-Time Purchase</span>
+            </div>
+            <p class="plan-tagline">Permanent boosts with no subscriptions and no waiting on ads.</p>
+            <ul class="plan-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Permanent Overclock</strong> — always-on yield boost without watching rewarded ads</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Double Offline Income</strong> — earn 2× as much whenever you return to the game</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>More Active Levels</strong> — run additional chapters simultaneously</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>No Subscription</strong> — pay once, keep forever, and restore across devices anytime</span>
+              </li>
+            </ul>
+            <p class="plan-footnote">Handled securely through the Apple App Store or Google Play. Optional bonus token packs also available in-app.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section class="section" id="download" style="padding-top: 12px;">
+      <div class="container">
+        <div class="cta-banner">
+          <img src="./icon.png" alt="Ctrl C / Cmd C app icon" class="cta-icon" width="64" height="64" />
+          <h2>Time to ship your first line of code.</h2>
+          <p>
+            Download Cmd C on iPhone and iPad, or Ctrl C on Android. Open Stacklandia, start pasting, and see how deep the conspiracy goes.
+          </p>
+          <div class="store-row">
+            <a
+              href="https://apps.apple.com/app/cmd-c-an-idle-game/id1606426386"
+              class="store-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Cmd C on the</span>
+                <span class="store-name">App Store</span>
+              </span>
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.amorfatite.pretentious"
+              class="store-btn store-btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+              </svg>
+              <span class="store-meta">
+                <span class="store-label">Ctrl C on</span>
+                <span class="store-name">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Ctrl C / Cmd C</strong> · Crafted by Andrew Zuo
+      </div>
+      <div class="footer-links">
+        <a href="../">All Apps</a>
+        <a href="https://www.reddit.com/r/CodenamePretentious/" target="_blank" rel="noopener noreferrer">Subreddit</a>
+        <a href="https://impure.github.io/privacy_policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="https://www.reddit.com/message/compose/?to=azuredown" target="_blank" rel="noopener noreferrer">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

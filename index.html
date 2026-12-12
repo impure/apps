@@ -6,7 +6,7 @@
   <title>Apps by Andrew Zuo</title>
   <meta
     name="description"
-    content="Independent mobile apps crafted with care, starting with Litany — spaced repetition language learning."
+    content="Independent mobile apps and games crafted by Andrew Zuo — including Litany and Ctrl C / Cmd C."
   />
   <link rel="icon" type="image/png" href="./litany/icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -120,6 +120,10 @@
     }
 
     .app-card {
+      --card-accent: var(--brand);
+      --card-accent-soft: var(--brand-soft);
+      --card-border-hover: var(--border-hover);
+      --card-icon-shadow: rgba(0, 132, 255, 0.26);
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 24px;
@@ -131,10 +135,25 @@
       transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
+    .app-card.theme-amber {
+      --card-accent: #f2740d;
+      --card-accent-soft: rgba(242, 116, 13, 0.11);
+      --card-border-hover: rgba(242, 116, 13, 0.48);
+      --card-icon-shadow: rgba(242, 116, 13, 0.3);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .app-card.theme-amber {
+        --card-accent: #ff8a24;
+        --card-accent-soft: rgba(255, 138, 36, 0.15);
+        --card-border-hover: rgba(255, 138, 36, 0.52);
+      }
+    }
+
     .app-card:hover {
       transform: translateY(-3px);
       box-shadow: var(--shadow-hover);
-      border-color: var(--border-hover);
+      border-color: var(--card-border-hover);
     }
 
     .app-top {
@@ -147,7 +166,7 @@
       width: 64px;
       height: 64px;
       border-radius: 16px;
-      box-shadow: 0 8px 20px rgba(0, 132, 255, 0.26);
+      box-shadow: 0 8px 20px var(--card-icon-shadow);
       flex-shrink: 0;
     }
 
@@ -183,8 +202,8 @@
       font-weight: 600;
       padding: 4px 10px;
       border-radius: 999px;
-      background: var(--brand-soft);
-      color: var(--brand);
+      background: var(--card-accent-soft);
+      color: var(--card-accent);
     }
 
     .app-actions {
@@ -202,7 +221,7 @@
       gap: 8px;
       padding: 11px 18px;
       border-radius: 12px;
-      background: var(--brand);
+      background: var(--card-accent);
       color: #ffffff;
       font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 0.92rem;
@@ -227,7 +246,7 @@
 
     .store-link:hover {
       color: var(--text);
-      border-color: var(--border-hover);
+      border-color: var(--card-border-hover);
     }
 
     footer {
@@ -271,7 +290,7 @@
       <p class="kicker">Andrew Zuo · Apps</p>
       <h1>Independent Apps</h1>
       <p class="intro">
-        Focused tools designed to get out of your way and help you learn, read, and get things done faster.
+        Focused mobile apps and narrative games designed to get out of your way—built independently by Andrew Zuo.
       </p>
     </div>
   </header>
@@ -316,6 +335,53 @@
             </a>
             <a
               href="https://play.google.com/store/apps/details?id=com.amorfatite.litany"
+              class="store-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Play
+            </a>
+          </div>
+        </article>
+
+        <article class="app-card theme-amber">
+          <div class="app-top">
+            <img src="./ctrl-c/icon.png" alt="Ctrl C / Cmd C app icon" class="app-icon" width="64" height="64" />
+            <div class="app-meta">
+              <h2>Ctrl C / Cmd C</h2>
+              <div class="app-category">Programming Idle Game · Story Campaign</div>
+            </div>
+          </div>
+
+          <p class="app-desc">
+            A narrative incremental game about software culture and an open-source conspiracy. Copy-paste your way through 16+ handcrafted chapters, shifting prestige systems, and a built-in level editor.
+          </p>
+
+          <div class="app-tags">
+            <span class="tag">iOS (Cmd C)</span>
+            <span class="tag">Android (Ctrl C)</span>
+            <span class="tag">16+ Chapters</span>
+            <span class="tag">Level Editor</span>
+          </div>
+
+          <div class="app-actions">
+            <a href="./ctrl-c/" class="btn-primary">
+              Explore Ctrl C
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a
+              href="https://apps.apple.com/app/cmd-c-an-idle-game/id1606426386"
+              class="store-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              App Store
+            </a>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.amorfatite.pretentious"
               class="store-link"
               target="_blank"
               rel="noopener noreferrer"
