@@ -406,7 +406,7 @@
       { flag: "🇩🇪", name: "From German", sub: "Englisch lernen" },
       { flag: "🇮🇹", name: "From Italian", sub: "Imparare l'inglese" },
       { flag: "🇷🇺", name: "From Russian", sub: "Изучать английский" },
-      { flag: "🇭🇺", name: "From Hungarian", sub: "Angol tanulás" }
+      { flag: "🇭🇺", name: "From Hungarian", sub: "Angoltanulás" }
     ]
   };
 
