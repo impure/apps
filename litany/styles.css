@@ -22,10 +22,10 @@
   --brand-soft: rgba(0, 132, 255, 0.1);
   --brand-soft-strong: rgba(0, 132, 255, 0.16);
 
-  /* Litany 4-tier SRS colors (from lib/Data/Colours.dart) */
+  /* Litany 3-tier SRS colors (from lib/Data/Colours.dart) */
   --srs-again: #f0544f;
   --srs-hard: #43a047;
-  --srs-good: #009688;
+  --srs-good: #2196f3;
 
   --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
   --shadow-md: 0 10px 30px -10px rgba(12, 40, 91, 0.12), 0 2px 8px rgba(15, 23, 42, 0.05);
