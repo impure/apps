@@ -184,8 +184,7 @@
   const RATING_MESSAGES = {
     again: "Reset · Reappears in this session",
     hard: "Words boosted · Next review ~2d",
-    good: "Words boosted · Next review ~4d",
-    easy: "Mastery jumped · Next review ~9d"
+    good: "Words boosted · Next review ~4d"
   };
 
   let currentLang = "es";
@@ -335,7 +334,6 @@
             <button type="button" class="srs-btn srs-again" data-rate="again">Again</button>
             <button type="button" class="srs-btn srs-hard" data-rate="hard">Hard</button>
             <button type="button" class="srs-btn srs-good" data-rate="good">Good</button>
-            <button type="button" class="srs-btn srs-easy" data-rate="easy">Easy</button>
           </div>
         `;
         answerPanel.querySelectorAll(".srs-btn").forEach((btn) => {
