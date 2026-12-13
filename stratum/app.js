@@ -430,4 +430,83 @@
       updateVigTtsStatus();
     });
   });
+
+  /* ========================================================================
+     Supported Sources: Interactive URL Auto-Discovery Preview
+     ======================================================================== */
+  const SOURCE_PREVIEWS = {
+    blogs: {
+      input: "https://stratechery.com",
+      output: "stratechery.com/feed/",
+      color: "#e85d04",
+      mods: ["RSS Auto-Discovery", "Hero Image Parsing", "One-Tap Full-Text Readability"]
+    },
+    youtube: {
+      input: "https://youtube.com/@veritasium",
+      output: "youtube.com/feeds/videos.xml?channel_id=UCHnyfMqiRRG1u-2MsSQLbXA",
+      color: "#dc2626",
+      mods: ["Built-In Player", "Playback Speed", "Video AI Summaries"]
+    },
+    substack: {
+      input: "https://www.platformer.news",
+      output: "platformer.news/feed",
+      color: "#ea580c",
+      mods: ["Inbox-Free Reading", "Full-Screen Mode", "Offline Precache"]
+    },
+    hn: {
+      input: "https://news.ycombinator.com",
+      output: "news.ycombinator.com/rss",
+      color: "#d97706",
+      mods: ["Direct Article Links", "Quick Thread Access", "AI Comment Summaries"]
+    },
+    github: {
+      input: "https://github.com/flutter/flutter",
+      output: "github.com/flutter/flutter/releases.atom",
+      color: "#4f46e5",
+      mods: ["Release Changelogs", "Tags & Commits", "Developer Activity"]
+    },
+    opml: {
+      input: "my-subscriptions.opml",
+      output: "48 feeds & 6 folders imported cleanly",
+      color: "#059669",
+      mods: ["Folders Preserved", "Instant OPML Export", "Shareable Archive RSS"]
+    }
+  };
+
+  const discoveryInput = document.getElementById("discovery-input");
+  const discoveryOutput = document.getElementById("discovery-output");
+  const discoveryMods = document.getElementById("discovery-mods");
+  const discoveryDot = document.getElementById("discovery-dot");
+  const sourceCards = document.querySelectorAll(".source-card[data-source]");
+
+  function selectSourcePreview(key) {
+    const data = SOURCE_PREVIEWS[key];
+    if (!data || !discoveryInput || !discoveryOutput || !discoveryMods) return;
+    discoveryInput.textContent = data.input;
+    discoveryOutput.textContent = data.output;
+    if (discoveryDot) {
+      discoveryDot.style.backgroundColor = data.color;
+    }
+    discoveryMods.innerHTML = "";
+    data.mods.forEach((mod) => {
+      const chip = document.createElement("span");
+      chip.className = "discovery-mod-chip";
+      chip.textContent = mod;
+      discoveryMods.appendChild(chip);
+    });
+    sourceCards.forEach((card) => {
+      const active = card.getAttribute("data-source") === key;
+      card.classList.toggle("is-active", active);
+      card.setAttribute("aria-pressed", String(active));
+    });
+  }
+
+  sourceCards.forEach((card) => {
+    card.addEventListener("click", () => {
+      const key = card.getAttribute("data-source");
+      if (key) selectSourcePreview(key);
+    });
+  });
+
+  selectSourcePreview("youtube");
 })();

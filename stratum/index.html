@@ -471,49 +471,146 @@
           </p>
         </div>
 
-        <div class="sources-grid">
-          <div class="source-card">
-            <span class="source-icon" aria-hidden="true">📰</span>
-            <div>
-              <h4>News &amp; Independent Blogs</h4>
-              <p>Full RSS &amp; Atom support with auto-discovery, hero images, and one-tap Readability.</p>
+        <!-- Interactive Auto-Discovery Preview Bar -->
+        <div class="discovery-bar" aria-live="polite">
+          <div class="discovery-flow">
+            <div class="discovery-input-pill">
+              <span class="discovery-dot" id="discovery-dot" aria-hidden="true"></span>
+              <span class="discovery-label">Pasted URL</span>
+              <code class="discovery-url" id="discovery-input">https://youtube.com/@veritasium</code>
+            </div>
+            <svg class="discovery-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+            <div class="discovery-result-pill">
+              <span class="discovery-status">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                Feed Discovered
+              </span>
+              <code class="discovery-resolved" id="discovery-output">youtube.com/feeds/videos.xml?channel_id=UCHnyfMqiRRG1u-2MsSQLbXA</code>
             </div>
           </div>
-          <div class="source-card">
-            <span class="source-icon" aria-hidden="true">▶️</span>
-            <div>
-              <h4>YouTube Channels</h4>
-              <p>Subscribe by channel URL, watch in the built-in player, control playback speed, and summarize videos.</p>
-            </div>
+          <div class="discovery-mods" id="discovery-mods">
+            <span class="discovery-mod-chip">Built-In Player</span>
+            <span class="discovery-mod-chip">Playback Speed</span>
+            <span class="discovery-mod-chip">Video AI Summaries</span>
           </div>
-          <div class="source-card">
-            <span class="source-icon" aria-hidden="true">✉️</span>
-            <div>
-              <h4>Substack &amp; Newsletters</h4>
-              <p>Keep long-form newsletters out of your email inbox and read them alongside your favorite blogs.</p>
+        </div>
+
+        <div class="sources-grid" role="list">
+          <button type="button" class="source-card src-blogs" data-source="blogs" aria-pressed="false">
+            <div class="source-card-top">
+              <span class="source-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 11a9 9 0 0 1 9 9" />
+                  <path d="M4 4a16 16 0 0 1 16 16" />
+                  <circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span class="source-format">RSS / Atom</span>
             </div>
-          </div>
-          <div class="source-card">
-            <span class="source-icon" aria-hidden="true">💬</span>
-            <div>
-              <h4>Hacker News &amp; Slashdot</h4>
-              <p>Direct article links plus quick access to discussions and AI comment-section summaries.</p>
+            <h4>News &amp; Independent Blogs</h4>
+            <p>Auto-discovers feeds from any homepage URL with hero images, Feed Mods, and one-tap full-text Readability.</p>
+            <div class="source-chips">
+              <span class="source-chip">Auto-Discovery</span>
+              <span class="source-chip">Full-Text Readability</span>
             </div>
-          </div>
-          <div class="source-card">
-            <span class="source-icon" aria-hidden="true">🐙</span>
-            <div>
-              <h4>GitHub Profiles &amp; Releases</h4>
-              <p>Track repository releases, tags, branches, discussions, and developer activity automatically.</p>
+          </button>
+
+          <button type="button" class="source-card src-youtube is-active" data-source="youtube" aria-pressed="true">
+            <div class="source-card-top">
+              <span class="source-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="5" width="19" height="14" rx="4" />
+                  <polygon points="10 9.2 15.5 12 10 14.8 10 9.2" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span class="source-format">@channel</span>
             </div>
-          </div>
-          <div class="source-card">
-            <span class="source-icon" aria-hidden="true">📦</span>
-            <div>
-              <h4>OPML &amp; Shareable Archives</h4>
-              <p>Bring your existing subscriptions in seconds with OPML import/export, or publish custom archives as feeds.</p>
+            <h4>YouTube Channels</h4>
+            <p>Follow creators without algorithmic rabbit holes. Watch in the built-in player, adjust speed, or read AI video recaps.</p>
+            <div class="source-chips">
+              <span class="source-chip">Built-In Player</span>
+              <span class="source-chip">Video Summaries</span>
             </div>
-          </div>
+          </button>
+
+          <button type="button" class="source-card src-substack" data-source="substack" aria-pressed="false">
+            <div class="source-card-top">
+              <span class="source-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 5h16" />
+                  <path d="M4 9.5h16" />
+                  <path d="M5 13.5h14v7l-7-3.6-7 3.6v-7z" />
+                </svg>
+              </span>
+              <span class="source-format">.substack.com</span>
+            </div>
+            <h4>Substack &amp; Newsletters</h4>
+            <p>Pull long-form essays out of your cluttered email inbox and read them offline alongside your regular feeds.</p>
+            <div class="source-chips">
+              <span class="source-chip">Inbox-Free</span>
+              <span class="source-chip">Full-Screen Reader</span>
+            </div>
+          </button>
+
+          <button type="button" class="source-card src-hn" data-source="hn" aria-pressed="false">
+            <div class="source-card-top">
+              <span class="source-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </span>
+              <span class="source-format">HN / Slashdot</span>
+            </div>
+            <h4>Hacker News &amp; Slashdot</h4>
+            <p>Jump straight to the linked article or thread, and let Stratum Pro distill hundreds of comments into key takeaways.</p>
+            <div class="source-chips">
+              <span class="source-chip">Direct Links</span>
+              <span class="source-chip">Comment Summaries</span>
+            </div>
+          </button>
+
+          <button type="button" class="source-card src-github" data-source="github" aria-pressed="false">
+            <div class="source-card-top">
+              <span class="source-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="2.5" />
+                  <circle cx="18" cy="6" r="2.5" />
+                  <circle cx="6" cy="18" r="2.5" />
+                  <path d="M6 8.5v7" />
+                  <path d="M18 8.5c0 4-3 5.5-9.5 5.5H6" />
+                </svg>
+              </span>
+              <span class="source-format">releases.atom</span>
+            </div>
+            <h4>GitHub Profiles &amp; Releases</h4>
+            <p>Paste any repo or developer profile to track new releases, changelogs, tags, commits, and discussions automatically.</p>
+            <div class="source-chips">
+              <span class="source-chip">Release Feeds</span>
+              <span class="source-chip">Developer Activity</span>
+            </div>
+          </button>
+
+          <button type="button" class="source-card src-opml" data-source="opml" aria-pressed="false">
+            <div class="source-card-top">
+              <span class="source-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+              </span>
+              <span class="source-format">.opml</span>
+            </div>
+            <h4>OPML &amp; Shareable Archives</h4>
+            <p>Migrate your entire feed list in seconds with OPML import/export—or turn your custom archives into public RSS feeds.</p>
+            <div class="source-chips">
+              <span class="source-chip">1-Click Import</span>
+              <span class="source-chip">Public Archive RSS</span>
+            </div>
+          </button>
         </div>
       </div>
     </section>
