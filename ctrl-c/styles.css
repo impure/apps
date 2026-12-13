@@ -1578,28 +1578,11 @@ button {
   gap: 6px;
 }
 
-.chapter-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
 .chapter-num {
   font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 700;
   color: var(--brand);
-}
-
-.chapter-mech {
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  font-weight: 600;
-  color: var(--text-muted);
-  background: var(--bg-subtle);
-  padding: 2px 8px;
-  border-radius: 999px;
 }
 
 .chapter-name {
@@ -1737,7 +1720,7 @@ button {
   pointer-events: none;
 }
 
-.cta-banner > * {
+.cta-banner>* {
   position: relative;
   z-index: 1;
 }
@@ -1889,6 +1872,7 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {

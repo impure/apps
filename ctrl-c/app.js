@@ -432,19 +432,16 @@
         {
           num: "Chapter 1",
           name: "Library Of Stacklandia",
-          mech: "Rewrite & New Project",
           blurb: "Master Ctrl/Cmd + C & V, buy keyboards, unlock automation, and earn Knowledge."
         },
         {
           num: "Chapter 2",
           name: "Calling Yourself Agile Over Being Agile",
-          mech: "Promotions & Story Points",
           blurb: "Train new hires, juggle sprint ceremonies, and meet an ambitious cloud executive."
         },
         {
           num: "Chapter 3",
           name: "Embrace The Yak Shave",
-          mech: "Multi-Track Resets",
           blurb: "Fix one small bug by rebuilding five dependencies in a row—and realize it's time to move on."
         }
       ]
@@ -458,31 +455,26 @@
         {
           num: "Chapter 4",
           name: "Unicorns Don't Exist",
-          mech: "Seed → Series C",
           blurb: "Pitch angels and VCs across escalating funding rounds to keep the runway alive."
         },
         {
           num: "Chapter 5",
           name: "Recurse, Recurse, Recurse",
-          mech: "Reorg & Deploy",
           blurb: "Balance rapid shipping against mounting technical debt before the codebase collapses."
         },
         {
           num: "Chapter 6",
           name: "Free As In Beer",
-          mech: "Git Rebase & Conferences",
           blurb: "Adopt the Standard Public License and build an open-source community around your product."
         },
         {
           num: "Chapter 7",
           name: "TL;DR",
-          mech: "High-Stakes Rewrite",
           blurb: "Read the fine print when a tech giant clones your work and tests your survival."
         },
         {
           num: "Chapter 8",
           name: "Glory To The Coming Age Of Free Software",
-          mech: "Liquidate & Buy Shares",
           blurb: "A corporate showdown that changes everything you thought you owned."
         }
       ]
@@ -496,19 +488,16 @@
         {
           num: "Chapter 9",
           name: "Tivoization",
-          mech: "Rebuild & New Project",
           blurb: "Rebuild your career from scratch and uncover the origins of a looming license shift."
         },
         {
           num: "Chapter 10",
           name: "LNU/Leinix",
-          mech: "Upgrade Kernel & Refactor",
           blurb: "Step back in time to witness the birth of the kernel that powered the modern web."
         },
         {
           num: "Chapter 11",
           name: "Or Any Later Version",
-          mech: "Tiered Recruitment",
           blurb: "See how three quiet words in a software license set the stage for The Great Reset."
         }
       ]
@@ -522,46 +511,45 @@
         {
           num: "Chapter 12",
           name: "The Great Reset",
-          mech: "Record Research",
           blurb: "Piece together the full plan behind SPL 4 and rally allies to stop it."
         },
         {
           num: "Chapter 13",
           name: "Best Laid Plans Of Devs And Managers",
-          mech: "Sprint Meetings & Research",
           blurb: "Coordinate ambitious research tracks while deadlines close in fast."
         },
         {
           num: "Chapter 14",
           name: "Return Of The Mach",
-          mech: "Rewrite In Rust & Shims",
           blurb: "Build a brand-new microkernel from first principles and optimize every layer."
         }
       ]
     },
     5: {
       title: "Act 5: Freax",
-      span: "Chapters 15 – 16+",
+      span: "Chapters 15 – 18",
       summary:
-        "The endgame arrives. Maintain user-space compatibility, win hardware and industry adoption, and fight for the future of open software—with new finale chapters actively in development.",
+        "The endgame arrives. Maintain user-space compatibility, win hardware and industry adoption, and fight for the future of open software as the Freax arc builds to its finale.",
       chapters: [
         {
           num: "Chapter 15",
           name: "We Don't Break User Space",
-          mech: "Merge & Make Release",
           blurb: "Bridge legacy software onto your new kernel without breaking everything people rely on."
         },
         {
           num: "Chapter 16",
           name: "You'll Own Nothing And You'll Be Happy",
-          mech: "Ecosystem Mapping",
           blurb: "Win over hardware makers and companies as the industry chooses sides."
         },
         {
-          num: "Upcoming",
-          name: "Act 5 Finale Chapters",
-          mech: "In Active Development",
-          blurb: "The closing chapters of the Freax arc are currently being built and shipped in free updates."
+          num: "Chapter 17",
+          name: "Free As In Freedom",
+          blurb: "Grow drivers, desktop support, gaming, and community adoption to turn a new kernel into a full ecosystem."
+        },
+        {
+          num: "Chapter 18",
+          name: "Year Of Leinix On The Desktop",
+          blurb: "The closing chapter of the Freax arc (currently in development)."
         }
       ]
     }
@@ -586,10 +574,7 @@
           .map(
             (ch) => `
           <article class="chapter-card">
-            <div class="chapter-card-top">
-              <span class="chapter-num">${ch.num}</span>
-              <span class="chapter-mech">${ch.mech}</span>
-            </div>
+            <span class="chapter-num">${ch.num}</span>
             <div class="chapter-name">${ch.name}</div>
             <p class="chapter-blurb">${ch.blurb}</p>
           </article>
