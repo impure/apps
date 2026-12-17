@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Stratum</title>
+  <meta
+    name="description"
+    content="Privacy Policy for Stratum, the cross-platform full-text RSS reader for iOS, Android, macOS, and Web."
+  />
+  <meta name="theme-color" content="#e85d04" />
+
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="./" class="back-hub" aria-label="Back to Stratum">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5" />
+            <path d="m12 19-7-7 7-7" />
+          </svg>
+          <span>Stratum</span>
+        </a>
+        <a href="./" class="brand">
+          <img src="./icon.png" alt="Stratum icon" class="brand-icon" width="34" height="34" />
+          <span>Stratum</span>
+        </a>
+      </div>
+
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="./eula.html">EULA</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" /><path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" /><path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+        </button>
+        <a href="./#download" class="btn-nav">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <div class="container legal-shell">
+      <div class="legal-header">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Legal · Stratum RSS Reader
+        </div>
+        <h1 class="legal-title">Privacy Policy</h1>
+        <p class="legal-meta">
+          <span>Effective Date: December 17, 2026</span>
+          <span>·</span>
+          <span>Last Updated: December 17, 2026</span>
+        </p>
+      </div>
+
+      <article class="legal-card">
+        <div class="legal-summary">
+          <strong>Plain-English Summary:</strong> Stratum lets you start reading immediately without creating an account. If you choose to sign in for cross-device sync, we store your email, feeds, folders, reading state, and archives on our servers so they stay in sync. We use Firebase for analytics, crash reporting, performance monitoring, and push notifications, RevenueCat for subscription verification, and AI providers (Google Gemini and OpenRouter) to summarize public articles, videos, and comments when you request AI summaries. <strong>We never sell your personal data and never show third-party behavioral ads.</strong> You can export your feeds (OPML) or delete your account at any time in Settings.
+        </div>
+
+        <nav class="legal-toc" aria-label="Table of contents">
+          <p class="legal-toc-title">Contents</p>
+          <ol>
+            <li><a href="#who-we-are">Who We Are &amp; Scope</a></li>
+            <li><a href="#information-we-collect">Information We Collect</a></li>
+            <li><a href="#how-we-use">How We Use Your Information</a></li>
+            <li><a href="#ai-summaries">AI Summaries &amp; Public Content</a></li>
+            <li><a href="#third-party-services">Third-Party Services &amp; Processors</a></li>
+            <li><a href="#third-party-content">Third-Party Feeds, Websites &amp; YouTube</a></li>
+            <li><a href="#data-storage">Data Storage, Security &amp; Retention</a></li>
+            <li><a href="#your-rights">Your Rights &amp; Choices</a></li>
+            <li><a href="#children">Children's Privacy</a></li>
+            <li><a href="#international">International Data Transfers</a></li>
+            <li><a href="#changes">Changes to This Policy</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ol>
+        </nav>
+
+        <div class="legal-content">
+          <h2 id="who-we-are">1. Who We Are &amp; Scope</h2>
+          <p>
+            This Privacy Policy explains how <strong>Andrew Zuo</strong> ("we," "us," or "our"), an independent software developer based in Ontario, Canada, collects, uses, stores, and shares information when you use the <strong>Stratum</strong> RSS and Atom feed reader applications on iOS, iPadOS, macOS, Android, and the Web (<code>stratum.web.app</code>), as well as our related backend services and website (collectively, the "Service").
+          </p>
+          <p>
+            By using Stratum, you agree to the practices described in this Privacy Policy. If you do not agree, please discontinue use of the Service.
+          </p>
+
+          <h2 id="information-we-collect">2. Information We Collect</h2>
+
+          <h3>2.1 Account &amp; Authentication Information</h3>
+          <ul>
+            <li><strong>Guest / Anonymous Use:</strong> You can use Stratum without registering. On first launch, Stratum automatically creates an anonymous guest account with randomly generated credentials stored securely on your device so your feeds and preferences work seamlessly.</li>
+            <li><strong>Optional Registered Account:</strong> If you choose to create or link an account to sync across devices, you may sign up with an email address and password, Sign in with Apple, or Sign in with Google. When you do, we collect your email address, display name or username, profile avatar (if provided by your OAuth provider), verification status, and authentication tokens.</li>
+          </ul>
+
+          <h3>2.2 Feeds, Reading Activity &amp; User Content</h3>
+          <ul>
+            <li><strong>Subscriptions &amp; Organization:</strong> RSS/Atom feed URLs, folders, feed display names, custom filtering rules, and per-feed preferences (such as auto-readability, auto AI summaries, notification limits, language overrides, and default YouTube playback speed).</li>
+            <li><strong>Reading State &amp; Archives:</strong> Read/unread status, read timestamps, total stories read count, pinned stories, snoozed stories, archived stories, and custom archive groups.</li>
+            <li><strong>Publicly Shared Archives:</strong> If you explicitly enable sharing for an archive group, the stories in that archive group become publicly accessible via a generated RSS feed URL.</li>
+            <li><strong>Offline Local Cache:</strong> Feeds, article text, readability views, and images are cached locally on your device (using SQLite and local caches) to enable fast offline reading.</li>
+            <li><strong>Optional Feedback:</strong> If you respond to an optional in-app survey or feedback prompt, we store your response associated with your account.</li>
+          </ul>
+
+          <h3>2.3 Subscriptions &amp; Purchase Metadata</h3>
+          <p>
+            Paid plans (such as Stratum Plus and Stratum Pro) are billed and processed exclusively by <strong>Apple (App Store)</strong> or <strong>Google (Google Play)</strong>. We never receive or store your credit card number, bank account, or billing address. We receive subscription entitlement status, plan tier, trial status, and expiration timestamps via Apple, Google, and RevenueCat to unlock paid features.
+          </p>
+
+          <h3>2.4 Diagnostics, Analytics &amp; Push Notifications</h3>
+          <ul>
+            <li><strong>Usage Analytics:</strong> We use Firebase Analytics to collect aggregated app usage events (such as opening stories, onboarding progress, feature usage, and subscription tier) to understand how Stratum is used and improve the product.</li>
+            <li><strong>Crash &amp; Error Reports:</strong> We use Firebase Crashlytics to collect crash logs, stack traces, non-fatal error messages, device model, OS version, app version, and basic account/country context to diagnose and fix issues.</li>
+            <li><strong>Performance &amp; Configuration:</strong> We use Firebase Performance Monitoring to measure app startup and network latency, and Firebase Remote Config to deliver feature flags and minimum supported version checks.</li>
+            <li><strong>Push Notification Tokens:</strong> If you grant notification permission, we store your Firebase Cloud Messaging (FCM) / Apple Push Notification service (APNs) device token to deliver new-article alerts and optional trial reminders.</li>
+            <li><strong>Feed Compatibility Logs:</strong> When you add or fetch a feed, our server may log the feed URL, success/error status, platform, and app build number to improve feed parsing reliability.</li>
+            <li><strong>Approximate Country Lookup (Onboarding):</strong> During initial onboarding, Stratum may make a one-time request to <code>api.country.is</code> (which inspects your IP address to return a two-letter country code) solely to suggest relevant local news feeds. We do not collect precise GPS location.</li>
+            <li><strong>Web Abuse Prevention:</strong> On the web app, Google reCAPTCHA may process browser and interaction signals to protect against automated abuse.</li>
+          </ul>
+
+          <h2 id="how-we-use">3. How We Use Your Information</h2>
+          <p>We use the information we collect solely to:</p>
+          <ul>
+            <li>Provide, operate, and synchronize your feeds, reading state, folders, rules, and archives across your devices.</li>
+            <li>Fetch RSS/Atom feeds, extract full-text readability views, and generate AI summaries when requested.</li>
+            <li>Deliver push notifications you have enabled for specific feeds or trial reminders.</li>
+            <li>Verify and manage active subscriptions, trials, and purchase restoration.</li>
+            <li>Monitor app stability, diagnose crashes, improve feed compatibility, and prevent abuse or rate-limit violations.</li>
+            <li>Respond to your support inquiries and legal requests.</li>
+          </ul>
+          <p>
+            <strong>We do not sell, rent, or trade your personal information, and we do not use your reading habits for third-party behavioral advertising.</strong>
+          </p>
+
+          <h2 id="ai-summaries">4. AI Summaries &amp; Public Content</h2>
+          <p>
+            When you use Stratum's AI summarization features (such as Article, PDF, YouTube video, or Hacker News/Slashdot comment summaries), our backend retrieves the public webpage, PDF, video/transcript, or comment thread associated with that story and sends that <strong>public content</strong> to third-party AI model providers—including <strong>Google (Gemini API)</strong> and <strong>OpenRouter</strong> (which routes requests to underlying AI models)—to generate a concise summary.
+          </p>
+          <ul>
+            <li>We do <strong>not</strong> send your name, email address, account credentials, or personal reading history to AI providers.</li>
+            <li>Generated summaries of public URLs may be cached on Stratum's servers so that other users requesting a summary of the same public article or discussion thread receive faster results without redundant processing.</li>
+          </ul>
+
+          <h2 id="third-party-services">5. Third-Party Services &amp; Processors</h2>
+          <p>
+            Stratum relies on trusted third-party infrastructure and service providers to operate. Each provider processes data according to its own privacy policy:
+          </p>
+
+          <div class="legal-table-wrap">
+            <table class="legal-table">
+              <thead>
+                <tr>
+                  <th>Provider</th>
+                  <th>Purpose</th>
+                  <th>Privacy Policy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Google Firebase</strong> (Analytics, Crashlytics, Performance, Remote Config, Cloud Messaging, Hosting)</td>
+                  <td>App analytics, crash reporting, performance monitoring, feature flags, push notifications, and web app hosting.</td>
+                  <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a></td>
+                </tr>
+                <tr>
+                  <td><strong>RevenueCat</strong></td>
+                  <td>Cross-platform subscription entitlement management and purchase receipt validation.</td>
+                  <td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">revenuecat.com/privacy</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Apple &amp; Google</strong> (App Store, Google Play, Sign in with Apple, Sign in with Google)</td>
+                  <td>App distribution, subscription billing, and optional OAuth account sign-in.</td>
+                  <td>
+                    <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy</a> ·
+                    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Google Gemini API &amp; OpenRouter</strong></td>
+                  <td>AI summarization of public articles, PDFs, YouTube videos, and comment discussions.</td>
+                  <td>
+                    <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Google Gemini</a> ·
+                    <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener noreferrer">OpenRouter Privacy</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>country.is</strong></td>
+                  <td>One-time IP-to-country lookup during onboarding to suggest local feeds.</td>
+                  <td><a href="https://country.is/" target="_blank" rel="noopener noreferrer">country.is</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            We may also disclose information if required to do so by law, subpoena, or valid legal process, or when we believe disclosure is necessary to protect our rights, your safety, or the safety of others.
+          </p>
+
+          <h2 id="third-party-content">6. Third-Party Feeds, Websites &amp; YouTube</h2>
+          <p>
+            Stratum is a feed reader that connects to third-party publishers, RSS/Atom feeds, websites, and YouTube. When you load images, open articles in the built-in WebView or your external browser, or watch videos in the embedded YouTube player, your device connects directly to those third-party servers.
+          </p>
+          <p>
+            Those third parties may collect information about your request (such as your IP address, user agent, or cookies) under their own privacy policies. Embedded YouTube playback is subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>. We are not responsible for the privacy practices of external websites or feed publishers.
+          </p>
+
+          <h2 id="data-storage">7. Data Storage, Security &amp; Retention</h2>
+          <ul>
+            <li><strong>Backend Infrastructure:</strong> Account data, feed subscriptions, folders, archives, and reading states are stored on Stratum's self-hosted PocketBase backend servers. All data in transit between Stratum apps and our servers is encrypted using HTTPS/TLS.</li>
+            <li><strong>On-Device Security:</strong> Authentication tokens and guest credentials are stored using platform-provided secure storage (such as iOS/macOS Keychain and Android Keystore) where supported.</li>
+            <li><strong>Retention:</strong> We retain your account and sync data for as long as your account remains active. Inactive push notification tokens and old diagnostic logs are periodically pruned. When you delete your account, your personal account record, feed subscriptions, folders, rules, reading history, archives, and push notification tokens are permanently deleted from our active database. De-identified cached public articles or AI summaries not tied to your personal identity may remain cached for general service efficiency.</li>
+          </ul>
+
+          <h2 id="your-rights">8. Your Rights &amp; Choices</h2>
+          <p>Depending on your location (including Canada under PIPEDA, the EEA/UK under GDPR, and California under CCPA/CPRA), you have the following rights regarding your personal information:</p>
+          <ul>
+            <li><strong>Access &amp; Portability:</strong> You can export your feed subscriptions at any time in standard OPML format from within Stratum, or contact us to request a copy of your personal data.</li>
+            <li><strong>Correction:</strong> You can update your account details and preferences directly in the app or by contacting us.</li>
+            <li><strong>Deletion:</strong> You can delete your account and associated personal data at any time directly inside the app via <strong>Settings → Delete Account</strong>, or by emailing <a href="mailto:andrew@andrewzuo.com">andrew@andrewzuo.com</a>.</li>
+            <li><strong>Notification Controls:</strong> You can disable push notifications at any time through your device's system settings or per-feed settings inside Stratum.</li>
+            <li><strong>Local Data Removal:</strong> Uninstalling the app or clearing browser storage removes the local offline cache and local credentials on that device.</li>
+            <li><strong>No Discrimination:</strong> We will not discriminate against you for exercising any of your privacy rights.</li>
+          </ul>
+          <p>
+            To exercise any of these rights or ask a question about your data, email <a href="mailto:andrew@andrewzuo.com">andrew@andrewzuo.com</a>. We will respond within 30 days (or sooner where required by law).
+          </p>
+
+          <h2 id="children">9. Children's Privacy</h2>
+          <p>
+            Stratum is not directed to children under the age of 13 (or under the age of 16 in the European Economic Area where applicable), and we do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us at <a href="mailto:andrew@andrewzuo.com">andrew@andrewzuo.com</a> and we will promptly delete it.
+          </p>
+
+          <h2 id="international">10. International Data Transfers</h2>
+          <p>
+            Stratum is operated from Canada and uses servers and third-party service providers (such as Google Firebase, RevenueCat, and AI providers) that may process data in Canada, the United States, the European Union, or other jurisdictions. By using the Service, you acknowledge that your information may be transferred to and processed in countries outside your country of residence, where data protection laws may differ.
+          </p>
+
+          <h2 id="changes">11. Changes to This Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect changes in Stratum's features, third-party services, or legal requirements. When we make material changes, we will update the "Last Updated" date at the top of this page and, where appropriate, notify you within the app. Your continued use of Stratum after changes take effect constitutes acceptance of the revised Privacy Policy.
+          </p>
+
+          <h2 id="contact">12. Contact Us</h2>
+          <p>If you have any questions, concerns, or privacy requests regarding Stratum, please contact:</p>
+          <div class="legal-contact-box">
+            <p><strong>Andrew Zuo</strong><br />Ontario, Canada</p>
+            <p>
+              <strong>Email:</strong> <a href="mailto:andrew@andrewzuo.com">andrew@andrewzuo.com</a><br />
+              <strong>Reddit:</strong> <a href="https://www.reddit.com/message/compose/?to=azuredown" target="_blank" rel="noopener noreferrer">u/azuredown</a>
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Stratum</strong> · Crafted by Andrew Zuo
+      </div>
+      <div class="footer-links">
+        <a href="./">Stratum Home</a>
+        <a href="../">All Apps</a>
+        <a href="https://stratum.web.app/" target="_blank" rel="noopener noreferrer">Web App</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./eula.html">EULA</a>
+        <a href="mailto:andrew@andrewzuo.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const themeBtn = document.getElementById("theme-toggle");
+      const savedTheme = localStorage.getItem("stratum-theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        root.setAttribute("data-theme", savedTheme);
+      } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        root.setAttribute("data-theme", "dark");
+      }
+      if (themeBtn) {
+        themeBtn.addEventListener("click", () => {
+          const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          root.setAttribute("data-theme", next);
+          localStorage.setItem("stratum-theme", next);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
