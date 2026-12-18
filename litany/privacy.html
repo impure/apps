@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Litany</title>
+  <meta
+    name="description"
+    content="Privacy Policy for Litany, the spaced-repetition language learning app for iOS, iPadOS, and Android."
+  />
+  <meta name="theme-color" content="#0084ff" />
+
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="./" class="back-hub" aria-label="Back to Litany">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5" />
+            <path d="m12 19-7-7 7-7" />
+          </svg>
+          <span>Litany</span>
+        </a>
+        <a href="./" class="brand">
+          <img src="./icon.png" alt="Litany icon" class="brand-icon" width="34" height="34" />
+          <span>Litany</span>
+        </a>
+      </div>
+
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="./eula.html">EULA</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" /><path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" /><path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+        </button>
+        <a href="./#download" class="btn-nav">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <div class="container legal-shell">
+      <div class="legal-header">
+        <h1 class="legal-title">Privacy Policy</h1>
+        <p class="legal-meta">
+          <span>Effective Date: December 17, 2026</span>
+          <span>·</span>
+          <span>Last Updated: December 17, 2026</span>
+        </p>
+      </div>
+
+      <article class="legal-card">
+        <div class="legal-summary">
+          <strong>Plain-English Summary:</strong> Litany is offline-first and lets you start learning immediately without creating an account. Your learning progress, review history, and notes live on your device by default. If you choose to create an optional account for cloud backup and sync, we store your email and learning progress in Google Firebase so you can restore or sync across devices. We use Firebase for analytics, crash reporting, configuration, and study reminders, Google AdMob for interstitial ads on the Free tier (removed with Litany Pro), RevenueCat for subscription verification, and OpenRouter to generate AI phrase breakdowns, conjugations, and mnemonics when you request them. <strong>We never sell your personal data.</strong> You can delete your account at any time in Settings.
+        </div>
+
+        <nav class="legal-toc" aria-label="Table of contents">
+          <p class="legal-toc-title">Contents</p>
+          <ol>
+            <li><a href="#who-we-are">Who We Are &amp; Scope</a></li>
+            <li><a href="#information-we-collect">Information We Collect</a></li>
+            <li><a href="#how-we-use">How We Use Your Information</a></li>
+            <li><a href="#ai-explanations">AI Language Explanations &amp; Caching</a></li>
+            <li><a href="#advertising">Advertising (Free Tier)</a></li>
+            <li><a href="#third-party-services">Third-Party Services &amp; Processors</a></li>
+            <li><a href="#data-storage">Data Storage, Security &amp; Retention</a></li>
+            <li><a href="#your-rights">Your Rights &amp; Choices</a></li>
+            <li><a href="#children">Children's Privacy</a></li>
+            <li><a href="#international">International Data Transfers</a></li>
+            <li><a href="#changes">Changes to This Policy</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ol>
+        </nav>
+
+        <div class="legal-content">
+          <h2 id="who-we-are">1. Who We Are &amp; Scope</h2>
+          <p>
+            This Privacy Policy explains how <strong>Andrew Zuo</strong> ("we," "us," or "our"), an independent software developer based in Ontario, Canada, collects, uses, stores, and shares information when you use the <strong>Litany</strong> language-learning applications on iOS, iPadOS, and Android, as well as our related backend services and website at <code>apps.andrewzuo.com/litany</code> (collectively, the "Service").
+          </p>
+          <p>
+            By using Litany, you agree to the practices described in this Privacy Policy. If you do not agree, please discontinue use of the Service.
+          </p>
+
+          <h2 id="information-we-collect">2. Information We Collect</h2>
+
+          <h3>2.1 Account &amp; Authentication Information</h3>
+          <ul>
+            <li><strong>Offline / No-Account Use:</strong> You can use Litany without registering. All core spaced-repetition study features work locally on your device without an account.</li>
+            <li><strong>Optional Cloud Sync Account:</strong> If you choose to create an account to back up or sync your progress across devices, you may register with an email address and password through Firebase Authentication. We store your email address, unique user identifier (UID), and authentication tokens to secure your cloud saves.</li>
+          </ul>
+
+          <h3>2.2 Learning Progress, Notes &amp; Preferences</h3>
+          <ul>
+            <li><strong>On-Device Study Data:</strong> Your active language pairs, word-level spaced-repetition schedules, session history, streaks, review heatmap dates, custom phrases or edits, custom word notes, and app preferences (such as daily new-word caps, blur mode, theme, and speech settings) are stored locally on your device.</li>
+            <li><strong>Optional Cloud Saves:</strong> When you are signed in and trigger a cloud save or enable Auto Cloud Sync, your language pair progress files, session snapshots, and notes are uploaded to Firebase Cloud Storage under your user ID so you can restore or synchronize them across devices.</li>
+            <li><strong>On-Device Text-to-Speech:</strong> Phrase audio playback uses your operating system's built-in text-to-speech engine locally on your device. Litany does not record your voice or send speech audio to our servers.</li>
+          </ul>
+
+          <h3>2.3 Subscriptions &amp; Purchase Metadata</h3>
+          <p>
+            Paid subscriptions (<strong>Litany Pro</strong>, billed monthly or annually) are processed exclusively by <strong>Apple (App Store)</strong> or <strong>Google (Google Play)</strong>. We never receive or store your credit card number, bank account, or billing address. We receive subscription entitlement status, active plan, trial status, and expiration timestamps via Apple, Google, and RevenueCat to unlock Pro features. If you are signed into a Litany account, we may also store your Pro license expiration timestamp in Cloud Firestore linked to your user ID.
+          </p>
+
+          <h3>2.4 Diagnostics, Analytics, Security &amp; Reminders</h3>
+          <ul>
+            <li><strong>Usage Analytics:</strong> We use Firebase Analytics to collect aggregated app usage events (such as languages added, review session milestones, onboarding progress, and plan tier) to understand how Litany is used and improve the app.</li>
+            <li><strong>Crash &amp; Error Reports:</strong> We use Firebase Crashlytics to collect crash logs, stack traces, non-fatal error messages, device model, OS version, and app version to diagnose and fix bugs.</li>
+            <li><strong>Configuration &amp; Abuse Prevention:</strong> We use Firebase Remote Config to deliver feature flags and default study settings, and Firebase App Check to verify that requests to Litany's backend come from genuine installations of the app.</li>
+            <li><strong>Study Reminder Notifications:</strong> If you enable daily study reminders and grant notification permission, Litany sends a device identifier, your Firebase Cloud Messaging (FCM) / Apple Push Notification service (APNs) token, the selected language display name, and your scheduled reminder time to Litany's backend so we can deliver your reminder notification.</li>
+          </ul>
+
+          <h2 id="how-we-use">3. How We Use Your Information</h2>
+          <p>We use the information we collect solely to:</p>
+          <ul>
+            <li>Provide, operate, and (when you opt in) back up and synchronize your language learning progress and notes across your devices.</li>
+            <li>Generate AI phrase breakdowns, word insights, verb conjugation tables, synonyms, and mnemonics when you request them.</li>
+            <li>Deliver study reminder push notifications you have scheduled.</li>
+            <li>Verify and manage active Litany Pro subscriptions, free trials, and purchase restoration.</li>
+            <li>Display advertisements on the Free tier to support ongoing development.</li>
+            <li>Monitor app stability, diagnose crashes, prevent abuse or rate-limit violations, and improve Litany.</li>
+            <li>Respond to your support inquiries and legal requests.</li>
+          </ul>
+          <p>
+            <strong>We do not sell, rent, or trade your personal information.</strong>
+          </p>
+
+          <h2 id="ai-explanations">4. AI Language Explanations &amp; Caching</h2>
+          <p>
+            When you use Litany's AI-powered study tools (such as AI phrase breakdowns, sub-phrase breakdowns, word breakdowns, part-of-speech lookup, synonyms, verb conjugation tables, verb descriptor explanations, or mnemonics), your app sends the relevant <strong>phrase, word, or verb form</strong> along with the native and target language names to Litany's backend server, which forwards the prompt to <strong>OpenRouter</strong> (which routes requests to underlying AI language models) to generate the explanation.
+          </p>
+          <ul>
+            <li>We do <strong>not</strong> send your name, email address, account credentials, or personal study history to AI providers.</li>
+            <li>Generated explanations for phrases, words, conjugations, and mnemonics may be cached on Litany's servers so that other learners requesting an explanation for the same language item receive faster results without redundant AI calls.</li>
+          </ul>
+
+          <h2 id="advertising">5. Advertising (Free Tier)</h2>
+          <p>
+            Litany's Free tier is supported by interstitial advertisements served via <strong>Google AdMob</strong>. When ads are displayed, Google and its advertising partners may collect and process device identifiers (such as IDFA on iOS or Advertising ID on Android), approximate location derived from IP address, and ad interaction data to serve and measure ads in accordance with <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's Advertising Policies</a>.
+          </p>
+          <ul>
+            <li>You can control ad personalization and tracking through your device's privacy settings (such as iOS App Tracking Transparency and Android Ads settings).</li>
+            <li>Upgrading to <strong>Litany Pro</strong> removes all advertisements from the app.</li>
+          </ul>
+
+          <h2 id="third-party-services">6. Third-Party Services &amp; Processors</h2>
+          <p>
+            Litany relies on trusted third-party infrastructure and service providers to operate. Each provider processes data according to its own privacy policy:
+          </p>
+
+          <div class="legal-table-wrap">
+            <table class="legal-table">
+              <thead>
+                <tr>
+                  <th>Provider</th>
+                  <th>Purpose</th>
+                  <th>Privacy Policy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Storage, Analytics, Crashlytics, Remote Config, App Check, Cloud Messaging)</td>
+                  <td>Optional account sign-in, cloud progress backup/sync, usage analytics, crash reporting, feature flags, abuse prevention, and push notification delivery.</td>
+                  <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Google AdMob</strong></td>
+                  <td>Interstitial advertisements displayed on the Free tier (disabled for Litany Pro subscribers).</td>
+                  <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></td>
+                </tr>
+                <tr>
+                  <td><strong>RevenueCat</strong></td>
+                  <td>Cross-platform subscription entitlement management and purchase receipt validation.</td>
+                  <td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">revenuecat.com/privacy</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Apple &amp; Google</strong> (App Store, Google Play)</td>
+                  <td>App distribution and subscription billing.</td>
+                  <td>
+                    <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy</a> ·
+                    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>OpenRouter</strong></td>
+                  <td>AI generation of phrase breakdowns, word explanations, verb conjugations, synonyms, and mnemonics.</td>
+                  <td><a href="https://openrouter.ai/privacy" target="_blank" rel="noopener noreferrer">openrouter.ai/privacy</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            We may also disclose information if required to do so by law, subpoena, or valid legal process, or when we believe disclosure is necessary to protect our rights, your safety, or the safety of others.
+          </p>
+
+          <h2 id="data-storage">7. Data Storage, Security &amp; Retention</h2>
+          <ul>
+            <li><strong>Local-First Storage:</strong> Your phrase database, study progress, and preferences are stored locally on your device.</li>
+            <li><strong>Cloud &amp; Backend Infrastructure:</strong> Optional cloud backups and account records are stored in Google Firebase (Cloud Storage, Cloud Firestore, and Firebase Authentication). Scheduled reminder metadata and cached AI linguistic explanations are stored on Litany's self-hosted backend servers. All data in transit between Litany and our servers or third-party services is encrypted using HTTPS/TLS.</li>
+            <li><strong>Retention:</strong> We retain your optional account and cloud save data for as long as your account remains active. Scheduled reminder entries are removed or updated when notifications are sent or canceled. When you delete your account, your Firebase Authentication account is permanently deleted and we remove your associated cloud save data upon request or automated cleanup. De-identified cached AI linguistic explanations not tied to any user account may remain cached for general service efficiency.</li>
+          </ul>
+
+          <h2 id="your-rights">8. Your Rights &amp; Choices</h2>
+          <p>Depending on your location (including Canada under PIPEDA, the EEA/UK under GDPR, and California under CCPA/CPRA), you have the following rights regarding your personal information:</p>
+          <ul>
+            <li><strong>Access &amp; Correction:</strong> You can inspect and manage your learning data directly inside Litany, or email us to request access to or correction of personal data associated with your account.</li>
+            <li><strong>Deletion:</strong> If you created an optional account, you can delete your account directly inside the app via <strong>Settings → Delete Account</strong>, or request complete deletion of your account and cloud saves by emailing <code>andrew [at] andrewzuo.com</code>.</li>
+            <li><strong>Notification Controls:</strong> You can disable study reminders at any time in Litany's settings or your device's system notification settings.</li>
+            <li><strong>Advertising Controls:</strong> You can limit ad tracking or reset your advertising identifier in your device's privacy settings, or upgrade to Litany Pro for an ad-free experience.</li>
+            <li><strong>Local Data Removal:</strong> Uninstalling the app removes all locally stored study progress, notes, and preferences from that device.</li>
+            <li><strong>No Discrimination:</strong> We will not discriminate against you for exercising any of your privacy rights.</li>
+          </ul>
+          <p>
+            To exercise any of these rights or ask a question about your data, email <code>andrew [at] andrewzuo.com</code>. We will respond within 30 days (or sooner where required by law).
+          </p>
+
+          <h2 id="children">9. Children's Privacy</h2>
+          <p>
+            Litany is not directed to children under the age of 13 (or under the age of 16 in the European Economic Area where applicable), and we do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us at <code>andrew [at] andrewzuo.com</code> and we will promptly delete it.
+          </p>
+
+          <h2 id="international">10. International Data Transfers</h2>
+          <p>
+            Litany is operated from Canada and uses servers and third-party service providers (such as Google Firebase, Google AdMob, RevenueCat, and OpenRouter) that may process data in Canada, the United States, the European Union, or other jurisdictions. By using the Service, you acknowledge that your information may be transferred to and processed in countries outside your country of residence, where data protection laws may differ.
+          </p>
+
+          <h2 id="changes">11. Changes to This Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect changes in Litany's features, third-party services, or legal requirements. When we make material changes, we will update the "Last Updated" date at the top of this page and, where appropriate, notify you within the app. Your continued use of Litany after changes take effect constitutes acceptance of the revised Privacy Policy.
+          </p>
+
+          <h2 id="contact">12. Contact Us</h2>
+          <p>If you have any questions, concerns, or privacy requests regarding Litany, please contact:</p>
+          <div class="legal-contact-box">
+            <p><strong>Andrew Zuo</strong><br />Ontario, Canada</p>
+            <p>
+              <strong>Email:</strong> <code>andrew [at] andrewzuo.com</code><br />
+              <strong>Reddit:</strong> <a href="https://www.reddit.com/message/compose/?to=azuredown" target="_blank" rel="noopener noreferrer">u/azuredown</a>
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Litany</strong> · Crafted by Andrew Zuo
+      </div>
+      <div class="footer-links">
+        <a href="./">Litany Home</a>
+        <a href="../">All Apps</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./eula.html">EULA</a>
+        <a href="https://www.reddit.com/message/compose/?to=azuredown" target="_blank" rel="noopener noreferrer">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const themeBtn = document.getElementById("theme-toggle");
+      const savedTheme = localStorage.getItem("litany-theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        root.setAttribute("data-theme", savedTheme);
+      } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        root.setAttribute("data-theme", "dark");
+      }
+      if (themeBtn) {
+        themeBtn.addEventListener("click", () => {
+          const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          root.setAttribute("data-theme", next);
+          localStorage.setItem("litany-theme", next);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
